@@ -380,7 +380,7 @@ Fórmula final: $\quad$ <span style="background-color: #fedbdb; border: 1px soli
 
 **Ejemplo 2**: $\quad$ Ácido fosfórico. 
 
-El fósforo pertenece al grupo 15 y según el nombre -**ico**, actua con número de oxidación $\ce{+ 5}$, a pesar de ser impar es una de las expciones luego tendremos que poner tres hidrógenos. 
+El fósforo pertenece al grupo 15 y según el nombre -**ico**, actua con número de oxidación $\ce{+ 5}$, a pesar de ser impar es una de las **excepciones** luego tendremos que poner tres hidrógenos. 
 
 Impar $\ce{\rightarrow H3POc}$
 
