@@ -360,9 +360,11 @@ El **hidrógeno** ($\ce{H}$) suele llevar un subíndice fijo según la valencia 
 
  - Si la valencia del no metal es **impar** (1, 3, 5, 7), el hidrógeno lleva un 1 (no se pone).
 
-    Excepción: **P**, **As**, **Sb** con valencia 3 o 5 llevan 3 hidrógenos.
+    Excepción: **B**, con valencia 3 y **P**, **As**, **Sb** con valencia 3 o 5 llevan 3 hidrógenos.
  
- - Si la valencia del no metal es **par** (2, 4, 6), el hidrógeno lleva un 2. 
+ - Si la valencia del no metal es **par** (2, 4, 6), el hidrógeno lleva un 2.
+
+    Excepción: **Si**, con valencia 2 o 4 lleva 4 hidrógenos.
 
 El **oxígeno** ($\ce{O}$) se calcula con una cuenta muy fácil:
 
