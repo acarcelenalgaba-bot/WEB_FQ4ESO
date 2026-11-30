@@ -224,6 +224,7 @@ Estos son los cambios principales que aparecen en hidruros y sales binarias:
 
 Con anterioridad a la publicación de las normas de la IUPAC del año 2005, los compuestos de oxígeno con un haluro se nombraban como los óxidos ($\ce{Cl2O}$ óxido de dicloro; $\ce{Cl2O5}$ pentaóxido de dicloro). Actualmente esta nomenclatura **no está aceptada**.
 
+<!--
 ### **3.1 Peróxidos** {: .caja-subtitulo}
 
 Los **peróxidos** son compuestos que se obtienen por la combinación entre un metal y el grupo peróxido o dióxido(2-) ($\ce{O2^{2-}}$). El subíndice del oxígeno forma parte del ion, por lo que no se puede eliminar. Se confunden fácilmente con los óxidos.
@@ -254,7 +255,9 @@ Sigue las mismas normas pero con la condición de que el subíndice del oxígeno
 Los peróxidos y los óxidos suelen confundirse cuando queremos nombrarlos. Una técnica para resolver este problema consiste en averiguar la valencia si fuera un óxido. Si dicha valencia no pertenece al elemento, nos encontramos con un peróxido.
 Ejemplo: En $\ce{Na2O2}$, si fuera un óxido el sodio tendría valencia 2; como el sodio solo tiene valencia 1, en consecuencia, es un peróxido.
 
-### **3.2 Hidróxidos** {: .caja-subtitulo}
+-->
+
+### **3.1 Hidróxidos** {: .caja-subtitulo}
 
 Los **hidróxidos** son compuestos que se obtienen por la unión de un metal con el grupo hidróxido ($\ce{OH-}$). Aunque en este caso nos encontramos con tres elementos diferentes, su nomenclatura y formulación es idéntica a los compuestos binarios, pues se trata al grupo hidróxido como un conjunto de un solo elemento.
 
@@ -263,7 +266,7 @@ Los **hidróxidos** son compuestos que se obtienen por la unión de un metal con
 | hidróxido de aluminio / trihidróxido de aluminio | $\ce{Al(OH)3}$ | hidróxido de calcio / dihidróxido de calcio | $\ce{Ca(OH)2}$ | 
 | hidróxido de níquel(II) / dihidróxido de níquel | $\ce{Ni(OH)2}$ | hidróxido de plomo(IV) / tetrahidróxido de plomo | $\ce{Pb(OH)4}$ | 
 
-### **3.3 Hidrógeno + no metal** {: .caja-subtitulo}
+### **3.2 Hidrógeno + no metal** {: .caja-subtitulo}
 
 El hidrógeno actúa con estado de oxidación +1 y los no metales con su respectivo estado de oxidación negativo. Los compuestos de los grupos 13, 14 y 15 son hidruros y tienen nombre común aceptado.
 
@@ -276,9 +279,7 @@ El hidrógeno actúa con estado de oxidación +1 y los no metales con su respect
 | **15** | $\ce{AsH3}$ | trihidruro de arsénico | arsano |
 | **15** | $\ce{PH3}$ | trihidruro de fósforo | fosfano |
 
-
 El resto, grupos 16 y 17, son **X-uros de hidrógeno**.
-
 
 | Fórmula (Grupo 17) | Nombre | Fórmula (Grupo 16) | Nombre | 
 | ----- | ----- | ----- | ----- | 
@@ -389,7 +390,7 @@ Fórmula final: $\quad$ <span style="background-color: #fedbdb; border: 1px soli
 
 **Ejemplo 3**: $\quad$ Ácido sulfúrico. 
 
-El azufre pertenece al grupo 16 y según el nombre -**ico**, actua con número de oxidación $\ce{+ 6}$, luego al ser grupo par tendremos que poner un hidrógeno. 
+El azufre pertenece al grupo 16 y según el nombre -**ico**, actua con número de oxidación $\ce{+ 6}$, luego al ser grupo par tendremos que poner dos hidrógenos. 
 
 Par $\ce{\rightarrow H2SOc}$
 
