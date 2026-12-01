@@ -470,7 +470,9 @@ Para **nombrarlas** hay que nombrar el anión y añadirle el nombre del catión 
 
 ### **B. Nomenclatura sistemática de composición** {: .caja-subtitulo2 #no-toc }
 
-Se nombra el anión con la terminación **-ato**; si hay más de uno, se indica con un prefijo numeral multiplicativo (*bis-*, *tris-*, *tetraquis-*, *pentaquis-*, *hexaquis-*). A continuación, la preposición **de** y el nombre del catión con prefijos numéricos.
+Se nombra el anión, empezando por el número de oxigenos (oxido) que haya con la terminación **-ato** del no metal. 
+
+Si hay más de un anión, se indica con un prefijo numeral multiplicativo (**bis-**, **tris-**, **tetraquis-**, **pentaquis-**, **hexaquis-**). A continuación, la preposición **de** y el nombre del catión con prefijos numéricos en el caso de que existan.
 
 Ejemplo: 
 
