@@ -436,7 +436,7 @@ Vamos a ver como se forma el anión a partir del ácido:
 
 Para **formularlas**, primero se escribe el catión y luego el anión. Al leer la fórmula, el orden seguido es el inverso. Las cargas de los iones se intercambian, simplificando si llegase el caso.
 
-Se utilizan los mismo prefijos que en los oxoácidos sustituyento **-ico** por **-ato** e **-oso** por **-ito** y perdiendo el nombre de ácido.
+Se utilizan los mismos prefijos que en los oxoácidos sustituyento **-ico** por **-ato** e **-oso** por **-ito** y perdiendo el nombre de ácido.
 
 | Oxoácido | Anión | Grupo 17 | Grupo 16 | Grupo 15 | Grupo 14 |
 | ----: | ----: |  :---: | :---: | :---: | :---: |
