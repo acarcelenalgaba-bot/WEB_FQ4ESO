@@ -42,13 +42,9 @@ Esencialmente, se dispone de dos sistemas para ajustar ecuaciones químicas:
 
 **Ejemplo resuelto:**
 
-a) Ajusta mediante tanteo la reacción de formación del óxido de azufre(VI) a partir de sus elementos.
+a) Ajusta **mediante tanteo** la reacción de formación del óxido de azufre(VI) a partir de sus elementos.
 
 $$\ce{S (s) + O2 (g) \rightarrow SO3 (g)}$$
-
-b) Ajusta mediante un sistema de ecuaciones la reacción de combustión del butano para dar $\ce{CO2}$ y agua en estado gaseoso.
-
-$$\ce{C4H10 (g) + O2 (g) \rightarrow CO2 (g) + H2O (g)}$$
 
 **Solución:**
 
@@ -56,17 +52,23 @@ a) Generalmente, iniciamos con un coeficiente estequiométrico 1 sobre el compue
 
 $$\ce{ 2 S (s) + 3 O2 (g) \rightarrow 2 SO3 (g)}$$
 
+b) Ajusta **mediante un sistema de ecuaciones** la reacción de combustión del butano para dar $\ce{CO2}$ y agua en estado gaseoso.
+
+$$\ce{C4H10 (g) + O2 (g) \rightarrow CO2 (g) + H2O (g)}$$
+
+**Solución:**
+
 b) En primer lugar, se asigna un coeficiente provisional a cada compuesto:
 
 $$\ce{\textbf{a} C4H10 (g) + \textbf{b} O2 (g) \rightarrow \textbf{c} CO2 (g) + \textbf{d} H2O (g)}$$
 
 Luego, se plantea una ecuación para cada elemento, de manera que el número de átomos del mismo sea igual en ambos miembros de la ecuación:
 
-*   **Carbono:** $\ce{\quad 4a = c}$
-*   **Hidrógeno:** $\ce{\quad 10a = 2d}$
-*   **Oxígeno:** $\ce{\quad 2b = 2c + d}$
+*   **Carbono:** $\ce{\quad 4a = c \hspace{2.2cm} (1)}$
+*   **Hidrógeno:** $\ce{\quad 10a = 2d \hspace{1cm} (2) }$
+*   **Oxígeno:** $\ce{\quad 2b = 2c + d \hspace{0.7cm} (3)}$
 
-Observarás que hay más incógnitas que ecuaciones, por lo que se asigna un valor cualquiera a una de estas incógnitas (por ejemplo $\ce{a = 2}$), y resolvemos el sistema.
+Observarás que hay más incógnitas que ecuaciones, por lo que se asigna un valor cualquiera a una de estas incógnitas (por ejemplo $\ce{a = 2}$), y resolvemos el sistema. De la ecuación 1, se obtiene que $\ce{c = 4*2 = 8}$; de la ecuación 2, se obtiene que $\ce{d = 10}$ y de la 3 se obtiene que $\ce{b = 13}$.
 
 Por último, se escribe la reacción ajustada:
 
