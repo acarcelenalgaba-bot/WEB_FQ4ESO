@@ -365,6 +365,7 @@ Aquí se pueden ver, resumidas, todas las relaciones que tienen su origen en el 
 
 ![...](imagenes/tema04/relaciones_mol.png){ style="display: block; margin: 0 auto; width: 75%; height: auto;" }
 
+<!---
 ## **4. Termoquímica**
 
 Se puede considerar que las reacciones químicas nos son útiles gracias a dos aspectos. Por un lado, nos permiten obtener sustancias nuevas o eliminar sustancias no deseadas; por otro, podemos aprovechar la energía que pueden absorber o emitir para enfriar o calentar, incluso para mover máquinas.
@@ -518,3 +519,4 @@ Calcula el pH de una disolución de ácido nítrico ($\ce{HNO3}$) 0,001 M.
 *   Como la estequiometría es 1:1 entre el nítrico y los hidrones: $\ce{[H^+] = 10^{-3} M}$
 *   Determinamos el pH: $\ce{pH = -\log \ [H^+] = -\log \ (10^{-3} M) = 3 < 7}$ (ácido)
 
+--->
