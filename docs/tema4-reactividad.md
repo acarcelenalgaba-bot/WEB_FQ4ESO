@@ -365,7 +365,7 @@ Aquí se pueden ver, resumidas, todas las relaciones que tienen su origen en el 
 
 ![...](imagenes/tema04/relaciones_mol.png){ style="display: block; margin: 0 auto; width: 75%; height: auto;" }
 
-<!---
+
 ## **4. Termoquímica**
 
 Se puede considerar que las reacciones químicas nos son útiles gracias a dos aspectos. Por un lado, nos permiten obtener sustancias nuevas o eliminar sustancias no deseadas; por otro, podemos aprovechar la energía que pueden absorber o emitir para enfriar o calentar, incluso para mover máquinas.
@@ -411,6 +411,8 @@ Existen dos situaciones claramente diferenciadas:
 | Formación de ozono: $\ce{3 O2 + Q \rightarrow 2 O3}$ | Combustión de metano: $\ce{CH4 + 2 O2 \rightarrow CO2 + 2 H2O + Q}$ |
 | $\ce{Q > 0}$ | $\ce{Q < 0}$ |
 
+<!---
+
 ### **Ejemplo resuelto** {: .caja-subtitulo #no-toc}
 
 Utilizando las energías de enlace, predice si la reacción de formación del agua en estado gaseoso, según la siguiente reacción, absorbe o desprende calor.
@@ -450,6 +452,7 @@ $$\ce{Q = E_{prod.} - E_{react.} = (-926 kJ \cdot mol^{-1}) - (-685,5 kJ \cdot m
 $$\ce{n_{H_2O} = \dfrac {\ce{m_{H_2O}}}{\ce{M(H2O)}} = \dfrac{\ce{1000 g}}{\ce{18 g \cdot mol^{-1}}} = 55,56 mol H2O}$$
 
 *   Con lo que se desprenden $\ce{Q = -240,5 kJ \cdot mol^{-1} \cdot 55,56 mol = -13.362,18 kJ}$
+
 
 ## **5. Cinética química**
 
