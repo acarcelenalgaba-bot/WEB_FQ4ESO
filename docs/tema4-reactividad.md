@@ -84,7 +84,7 @@ Ajusta las siguientes reacciones:
     <td>$\ce{b)\quad KClO3 \longrightarrow KCl + O2}$</td>
     </tr>
   <tr>
-    <td>$\ce{c)\quad SO2 \longrightarrow O2 + SO3}$</td>
+    <td>$\ce{c)\quad SO2 + O2 \longrightarrow SO3}$</td>
     <td>$\ce{d)\quad CH3-CH3 + O2 \longrightarrow CO2 + H2O}$</td>
     </tr>
   <tr>
