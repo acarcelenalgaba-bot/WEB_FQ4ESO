@@ -2,7 +2,7 @@
 
 ## **1. La reacción química**
 
-¿Sabéis qué es una reacción química? ¿Conocéis la diferencia entre reactivos y productos? ¿Os suenan los conceptos de estequiometría y ajuste?
+¿Sabéis qué es una reacción química? ¿Conocéis la diferencia entre reactivos y productos? ¿Os suenan los conceptos de estequiometría y ajuste? Éstas y otras cosas es lo que vamos a trabajar en esta unidad didáctica.
 
 ### **Vocabulario** {: .caja-subtitulo #no-toc}
 
