@@ -96,7 +96,7 @@ Ajusta las siguientes reacciones:
   </tr>
 </table>
 
-Simulador de Ajuste de reacciones:
+**Simulador de Ajuste de reacciones**:
 
 [Abrir Simulador 3D: Ajuste y Ley de Lavoisier](https://acarcelenalgaba-bot.github.io/SIMULARES_4ESO/simulador1_ajuste_lavoisier.html)
 
