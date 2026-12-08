@@ -82,23 +82,28 @@ Ajusta las siguientes reacciones:
   <tr>
     <td>$\ce{a)\quad Mn + O2 \longrightarrow Mn2O3}$</td>
     <td>$\ce{b)\quad KClO3 \longrightarrow KCl + O2}$</td>
-    <td>$\ce{c)\quad SO2 \longrightarrow O2 + SO3}$</td>
-  </tr>
+    </tr>
   <tr>
+    <td>$\ce{c)\quad SO2 \longrightarrow O2 + SO3}$</td>
     <td>$\ce{d)\quad CH3-CH3 + O2 \longrightarrow CO2 + H2O}$</td>
+    </tr>
+  <tr>
     <td>$\ce{e)\quad CO2 + H2O \longrightarrow CH3OH + O2}$</td>
     <td>$\ce{f)\quad H3PO4 + Ca(OH)2 \longrightarrow Ca3(PO4)2 + H2O}$</td>
-  </tr>
-    <tr>
+    </tr>
+  <tr>
     <td>$\ce{g)\quad Fe + S \longrightarrow Fe2S3}$</td>
     <td>$\ce{h)\quad N2 + H2 \longrightarrow NH3}$</td>
+  </tr>
+  <tr>
     <td>$\ce{i)\quad H2O2 \longrightarrow H2O + O2}$</td>
+    <td></td>
   </tr>
 </table>
 
 **Simulador de Ajuste de reacciones**:
 
-[Abrir Simulador: Ajuste de reacciones](https://acarcelenalgaba-bot.github.io/SIMULARES_4ESO/simulador1_ajuste_lavoisier.html)
+[Abrir Simulador: Ajuste de reacciones](https://acarcelenalgaba-bot.github.io/SIMULARES_4ESO/TEMA_4/simulador1_ajuste_lavoisier.html)
 
 
 ## **2. Leyes ponderales**
@@ -182,7 +187,7 @@ Bajo esta nueva perspectiva, la ley de los volúmenes de combinación puede ser 
 
 **Simulador de Moléculas diatómicas y volúmenes de combinación**:
 
-[Abrir Simulador: Moléculas diatómicas y volúmenes de combinación](https://acarcelenalgaba-bot.github.io/SIMULARES_4ESO/simulador2_gay_lussac_avogadro.html)
+[Abrir Simulador: Moléculas diatómicas y volúmenes de combinación](https://acarcelenalgaba-bot.github.io/SIMULARES_4ESO/TEMA_4/SImulador2_gay_lussac_avogadro.html)
 
 ## **3. El mol**
 
@@ -354,7 +359,7 @@ La presión total es la suma de ambas presiones: $\ce{p_{T} = p_{O_2} + p_{N_2} 
 
 **Simulador de Presión parcial, temperatura y volumen molar**:
 
-[Abrir Simulador: Presión parcial, temperatura y volumen molar](https://acarcelenalgaba-bot.github.io/SIMULARES_4ESO/simulador3_gases_ideales.html)
+[Abrir Simulador: Presión parcial, temperatura y volumen molar](https://acarcelenalgaba-bot.github.io/SIMULARES_4ESO/TEMA_4/SImulador3_gases_ideales.html)
 
 ### **D. Ejercicios con gases** {: .caja-subtitulo #no-toc}
 
@@ -402,7 +407,7 @@ $$\ce{E_{H_2O} = 2 E_{H-O} = 2 \cdot (-463) = - 926 kJ\cdot mol^{-1}}$$
 
 **Simulador de Ruptura/formación de enlaces**:
 
-[Abrir Simulador: Ruptura/formación de enlaces](https://acarcelenalgaba-bot.github.io/SIMULARES_4ESO/simulador4_termoquimica_enlaces.html)
+[Abrir Simulador: Ruptura/formación de enlaces](https://acarcelenalgaba-bot.github.io/SIMULARES_4ESO/TEMA_4/SImulador4_termoquimica_enlaces.html)
 
 ### **Tipos de reacciones** {: .caja-subtitulo #no-toc}
 
