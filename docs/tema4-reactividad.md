@@ -96,6 +96,11 @@ Ajusta las siguientes reacciones:
   </tr>
 </table>
 
+Simulador de Ajuste de reacciones:
+
+[Abrir Simulador 3D: Ajuste y Ley de Lavoisier](https://acarcelenalgaba-bot.github.io/SIMULARES_4ESO/simulador1_ajuste_lavoisier.html)
+
+
 ## **2. Leyes ponderales**
 
 A lo largo del siglo XVIII la determinación precisa de masas y volúmenes permitió obtener las denominadas **leyes ponderales** (del latín *ponderatio*: «pesar»), que permitieron a la química el inicio de su desarrollo como ciencia.
