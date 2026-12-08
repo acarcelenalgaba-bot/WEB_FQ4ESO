@@ -98,7 +98,7 @@ Ajusta las siguientes reacciones:
 
 **Simulador de Ajuste de reacciones**:
 
-[Abrir Simulador 3D: Ajuste y Ley de Lavoisier](https://acarcelenalgaba-bot.github.io/SIMULARES_4ESO/simulador1_ajuste_lavoisier.html)
+[Abrir Simulador: Ajuste de reacciones](https://acarcelenalgaba-bot.github.io/SIMULARES_4ESO/simulador1_ajuste_lavoisier.html)
 
 
 ## **2. Leyes ponderales**
@@ -179,6 +179,10 @@ En 1811, el italiano Amadeo Avogadro propuso un modelo alternativo que ampliaba 
 Bajo esta nueva perspectiva, la ley de los volúmenes de combinación puede ser fácilmente interpretada. Ya no faltan átomos.
 
 ![...](imagenes/tema04/avogadro.png){ style="display: block; margin: 0 auto; width: 75%; height: auto;" }
+
+**Simulador de Moléculas diatómicas y volúmenes de combinación**:
+
+[Abrir Simulador: Moléculas diatómicas y volúmenes de combinación](https://acarcelenalgaba-bot.github.io/SIMULARES_4ESO/simulador2_gay_lussac_avogadro.html)
 
 ## **3. El mol**
 
@@ -348,6 +352,10 @@ Ambas sustancias son gaseosas en las condiciones del problema, produciendo cada 
 
 La presión total es la suma de ambas presiones: $\ce{p_{T} = p_{O_2} + p_{N_2} = 1,649}$ atm.
 
+**Simulador de Presión parcial, temperatura y volumen molar**:
+
+[Abrir Simulador: Presión parcial, temperatura y volumen molar](https://acarcelenalgaba-bot.github.io/SIMULARES_4ESO/simulador3_gases_ideales.html)
+
 ### **D. Ejercicios con gases** {: .caja-subtitulo #no-toc}
 
 Si involucramos la relación entre moles de un gas y el volumen que ocupa, podemos ampliar el estado de las sustancias que se estudian en las reacciones.
@@ -391,6 +399,10 @@ Como en una reacción química hay una reestructuración de átomos, implica:
 A un compuesto químico se le puede asignar un nivel energético correspondiente a la suma de sus energías de enlace. Por ejemplo, conociendo que la energía del enlace H–O es de 463 kJ·mol$^{-1}$ en valor absoluto, estimamos el nivel energético de la molécula de agua como:
 
 $$\ce{E_{H_2O} = 2 E_{H-O} = 2 \cdot (-463) = - 926 kJ\cdot mol^{-1}}$$
+
+**Simulador de Ruptura/formación de enlaces**:
+
+[Abrir Simulador: Ruptura/formación de enlaces](https://acarcelenalgaba-bot.github.io/SIMULARES_4ESO/simulador4_termoquimica_enlaces.html)
 
 ### **Tipos de reacciones** {: .caja-subtitulo #no-toc}
 
