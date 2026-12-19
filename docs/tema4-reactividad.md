@@ -4,16 +4,6 @@
 
 ¿Sabéis qué es una reacción química? ¿Conocéis la diferencia entre reactivos y productos? ¿Os suenan los conceptos de estequiometría y ajuste? Éstas y otras cosas es lo que vamos a trabajar en esta unidad didáctica.
 
-### **Vocabulario** {: .caja-subtitulo #no-toc}
-
-Se denominan **reacciones homogéneas** aquellas en las que todas las sustancias implicadas se encuentran en el mismo estado de agregación.
-
-$$\ce{ 2 H2 (g) + O2 (g) \rightarrow 2 H2O (g) }$$
-
-En caso contrario, se denominan **heterogéneas**.
-
-$$\ce{CaCO3 (s) \rightarrow CaO (s) + CO2 (g)}$$
-
 El mundo que nos rodea está en constante cambio. Las transformaciones se suceden sin que apenas seamos conscientes de ellas.
 
 <div style="background-color: #e6f7ff; padding: 12px 16px; border-radius: 4px; color: #000000;">
@@ -23,6 +13,14 @@ Una <strong>reacción química</strong> es el proceso en el que unas determinada
 Para la representación de las reacciones químicas se utiliza la **ecuación química**:
 
 ![...](imagenes/tema04/ecuacion.png){ style="display: block; margin: 0 auto; width: 75%; height: auto;" }
+
+Se denominan **reacciones homogéneas** aquellas en las que todas las sustancias implicadas se encuentran en el mismo estado de agregación.
+
+$$\ce{ 2 H2 (g) + O2 (g) \rightarrow 2 H2O (g) }$$
+
+En caso contrario, se denominan **heterogéneas**.
+
+$$\ce{CaCO3 (s) \rightarrow CaO (s) + CO2 (g)}$$
 
 ### **Ajuste de reacciones químicas** {: .caja-subtitulo #no-toc}
 

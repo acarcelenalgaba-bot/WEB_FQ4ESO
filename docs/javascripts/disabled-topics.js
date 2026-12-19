@@ -5,11 +5,10 @@ const DISABLED_TOPICS = [
   //"tema2-carbono",
   //"tema3-formulacion",
   //"tema4-reactividad",
-  "tema5-cinematica",
-  "tema6-dinamica",
-  "tema7-gravitacion",
-  "tema8-presion",
-  "tema9-energia"
+  //"tema5-cinematica",
+  //"tema6-dinamica",
+  //"tema7-gravitacion",
+  //"tema8-presion"
 ];
 // =========================================================================
 
