@@ -63,33 +63,40 @@ $$
 
 El estudio de la física se inicia con el estudio del movimiento. El movimiento está presente en todos los actos de nuestra vida, pero ¿qué es el movimiento?
 
-<div style="background-color: #e6f7ff; border-left: 5px solid #1890ff; padding: 12px 16px; border-radius: 4px; color: #000000;">
-El <strong>movimiento</strong> es la variación de la posición respecto a un punto que consideramos fijo.
+<div style="background-color: #e6f7ff;  padding: 12px 16px; border-radius: 4px; color: #000000;">
+El <strong>movimiento</strong> es la variación de la <strong>posición</strong> respecto a un punto que consideramos <strong>fijo</strong>.
 </div>
 
-### A. El sistema de referencia y la posición {: .caja-subtitulo #no-toc}
+### **A. El sistema de referencia y la posición** {: .caja-subtitulo #no-toc}
 
-<div style="background-color: #e6f7ff; border-left: 5px solid #1890ff; padding: 12px 16px; border-radius: 4px; color: #000000;">
-El <strong>sistema de referencia (SR)</strong> es el conjunto formado por un punto fijo denominado origen de coordenadas y unas direcciones adecuadas conocidas como ejes que permiten definir la posición de un objeto mediante las coordenadas que ocupa respecto del origen.
-<br>Por tanto, la posición es un vector y su unidad en el SI es el metro (m).
+<div style="background-color: #e6f7ff;  padding: 12px 16px; border-radius: 4px; color: #000000;">
+El <strong>sistema de referencia (SR)</strong> es el conjunto formado por un punto fijo denominado <strong>origen de coordenadas</strong> y unas direcciones adecuadas conocidas como <strong>ejes</strong> que permiten definir la posición de un objeto mediante las coordenadas que ocupa respecto del origen.
+<br>Por tanto, la <strong>posición</strong> es un vector y su unidad en el SI es el metro (m).
 </div>
 
 De entre todos los sistemas de referencia posibles, nosotros vamos a trabajar con el sistema de referencia cartesiano, formado por uno, dos o tres ejes perpendiculares entre sí, a los que se denomina eje $X$, eje $Y$ y eje $Z$.
 
-### B. Trayectoria, desplazamiento y espacio recorrido {: .caja-subtitulo #no-toc}
+La posición de un objeto móvil se expresa mediante las coordenadas que ocupa en este sistema. Por ejemplo, para el caso bidimensional (2D) tenemos:
 
-* **La trayectoria** es la línea imaginaria que resulta de unir todos los puntos por los que ha pasado el móvil.
+![...](imagenes/tema05/sistema_referencia_cartesiano.png){ style="display: block; margin: 0 auto; width: 80%; height: auto;" }
+
+### **B. Trayectoria, espacio recorrido y desplazamiento** {: .caja-subtitulo #no-toc}
+
+Vamos a estudiar estas magnitudes con ayuda de una avión de papel:
+
+* **La trayectoria** es la línea imaginaria que resulta de unir todos los puntos por los que ha pasado el móvil (avión, en nuestro caso).
+  
 * **El espacio recorrido** es la distancia que recorre el móvil sobre su trayectoria.
+
 * **El vector desplazamiento** ($\Delta\vec{r}$) es la diferencia entre las dos posiciones (final e inicial). Su longitud nos indica la distancia en línea recta entre los puntos.
 
-{ style="display: block; margin: 0 auto; width: 75%; height: auto;" }
-*(Imagen: Esquema de trayectoria, espacio recorrido y vector desplazamiento)*
+![...](imagenes/tema05/desplazamiento.png){ style="display: block; margin: 0 auto; width: 80%; height: auto;" }
 
-El tipo de trayectoria nos permite distinguir entre movimientos **rectilíneos** (línea recta) y **curvilíneos** (trayectoria curva).
+El **tipo de trayectoria** nos permite distinguir entre movimientos **rectilíneos** (línea recta) y **curvilíneos** (trayectoria curva).
 
-### C. La velocidad {: .caja-subtitulo #no-toc}
+### **C. La velocidad** {: .caja-subtitulo #no-toc}
 
-<div style="background-color: #e6f7ff; border-left: 5px solid #1890ff; padding: 12px 16px; border-radius: 4px; color: #000000;">
+<div style="background-color: #e6f7ff;  padding: 12px 16px; border-radius: 4px; color: #000000;">
 La <strong>velocidad</strong> es una magnitud vectorial que cuantifica el ritmo y la dirección a la cual se produce un movimiento. En el SI, se mide en metros por segundo ($\text{m}\cdot\text{s}^{-1}$).
 </div>
 
@@ -99,7 +106,7 @@ La <strong>velocidad</strong> es una magnitud vectorial que cuantifica el ritmo 
 
 ### D. La aceleración {: .caja-subtitulo #no-toc}
 
-<div style="background-color: #e6f7ff; border-left: 5px solid #1890ff; padding: 12px 16px; border-radius: 4px; color: #000000;">
+<div style="background-color: #e6f7ff;  padding: 12px 16px; border-radius: 4px; color: #000000;">
 La <strong>aceleración</strong> es una magnitud vectorial que cuantifica el ritmo y dirección a la cual se produce la variación de velocidad. Su unidad en el SI es el metro partido por segundo al cuadrado ($\text{m}\cdot\text{s}^{-2}$).
 </div>
 
