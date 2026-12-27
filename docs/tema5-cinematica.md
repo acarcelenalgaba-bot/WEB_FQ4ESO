@@ -76,11 +76,6 @@ El <strong>sistema de referencia (SR)</strong> es el conjunto formado por un pun
 
 De entre todos los sistemas de referencia posibles, nosotros vamos a trabajar con el sistema de referencia cartesiano, formado por uno, dos o tres ejes perpendiculares entre sí, a los que se denomina eje $X$, eje $Y$ y eje $Z$.
 
-![Corredoras: movimiento en una dimensión](imagenes/tema05/movimiento_1D.png){ style="display: inline-block; vertical-align: middle; width: 31%; height: auto;" }
-![Lanzamiento a canasta: movimiento en dos dimensiones](imagenes/tema05/movimiento_2D.png){ style="display: inline-block; vertical-align: middle; width: 29%; height: auto;" }
-![Cigüeña volando: movimiento en tres dimensiones](imagenes/tema05/movimiento_3D.png){ style="display: inline-block; vertical-align: middle; width: 33%; height: auto;" }
-{: style="text-align: center;" }
-
 La posición de un objeto móvil se expresa mediante las coordenadas que ocupa en este sistema. Por ejemplo, para el caso bidimensional (2D) tenemos:
 
 ![...](imagenes/tema05/sistema_referencia_cartesiano.png){ style="display: block; margin: 0 auto; width: 80%; height: auto;" }
@@ -97,9 +92,11 @@ Vamos a estudiar estas magnitudes con ayuda de una avión de papel:
 
 ![...](imagenes/tema05/desplazamiento.png){ style="display: block; margin: 0 auto; width: 80%; height: auto;" }
 
-El **tipo de trayectoria** nos permite distinguir entre movimientos **rectilíneos** (línea recta) y **curvilíneos** (trayectoria curva).
+El **tipo de trayectoria** nos permite distinguir entre movimientos **rectilíneos** (cuando la trayectoria es una línea recta) y **curvilíneos** (cuando la trayectoria es curva).
 
-![Avión que deja una estela curva: trayectoria curvilínea](imagenes/tema05/trayectoria_curva.png){ style="display: block; margin: 0 auto; width: 40%; height: auto;" }
+![Avión que deja una estela curva: trayectoria curvilínea](imagenes/tema05/trayectoria_curva.png){ style="display: block; margin: 0 auto; width: 30%; height: auto;" }
+
+Tanto el **desplazamiento** como el **espacio recorrido** son longitudes y se miden en unidades de longitud, en el SI en metros (m).
 
 ### **C. La velocidad** {: .caja-subtitulo #no-toc}
 
