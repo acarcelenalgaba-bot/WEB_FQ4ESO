@@ -108,7 +108,18 @@ Si para trasladarnos de una ciudad a otra que dista 100 km hemos tardado una hor
 
 * **Velocidad media:** Es el cociente entre el desplazamiento del móvil ($\Delta\vec{r}$) y el tiempo invertido ($\Delta t$).
 
+<div class="arithmatex-box" style="
+    width: fit-content;
+    margin: 20px auto;
+    background-color: #f0f7ff; 
+    border: 1px solid #0056b3;
+    padding: 0px 10px; 
+    border-radius: 6px; 
+    box-shadow: 0 5px 15px rgba(0, 86, 179, 0.15);
+">
     $$ \vec{v}_m = \frac{\Delta\vec{r}}{\Delta t} = \frac{\vec{r}_{final} - \vec{r}_{inicial}}{t_{final} - t_{inicial}}  $$
+</div>
+
 
 * **Velocidad instantánea:** Es la velocidad del móvil en un instante. Es un vector cuyo módulo podríamos observar en un velocímetro (celeridad).
 
