@@ -374,34 +374,41 @@ Si la **velocidad inicial** es **nula**, tenemos la **caída libre**. Las expres
 
 El **movimiento circular uniforme (MCU)** es un movimiento curvilíneo cuya trayectoria es una circunferencia y el módulo de su velocidad es constante. Esto implica que la aceleración tangencial es cero ($\ce{a_t = 0}$) y el módulo de la aceleración normal es constante ($\ce{a_n = cte}$).
 
-**Magnitudes angulares:**
+### **Magnitudes angulares:** {: .caja-subtitulo2 #no-toc}
 
-Como se observa en la gráfica de la trayectoria del movimiento circular, aunque el movimiento tiene dos dimensiones, podemos transformarlo en un movimiento en una sola dimensión si consideramos el **ángulo** que forma el vector posición con uno de los ejes ($\ce{\theta}$, ya que el módulo del vector posición no varía. En el SI el **ángulo** se mide en **radianes**. 
+Como se observa en la gráfica de la trayectoria del movimiento circular, aunque el movimiento tiene dos dimensiones, podemos transformarlo en un movimiento en una sola dimensión si consideramos el **ángulo** ($\ce{\theta}$) que forma el vector posición con uno de los ejes, ya que el módulo del vector posición no varía. 
+
+![Velocidad y aceleración normal en el MCU](imagenes/tema05/mcu.png){ style="display: block; margin: 0 auto; width: 25%; height: auto;" }
 
 Se define **radián** como el ángulo cuyo arco tiene la misma longitud que el radio.
 
 * **Ángulo ($\theta$):** 
-  Dividiendo el espacio recorrido por el radio de la curvatura, tenemos el ángulo recorrido que se mide en radianes:
+  Dividiendo el espacio recorrido por el radio de la curvatura, tenemos el ángulo recorrido que se mide en **radianes** en el SI:
 
 $$\ce{\quad \theta \ = \dfrac{\ce{x}}{\ce{R}}}$$
 
 * **Velocidad angular ($\omega$):** $\ce{\quad \omega \ = \dfrac{\ce{\Delta\theta}}{\ce{\Delta t}} \quad }$ (rad/s)
 
-$$\ce{\omega \ = \dfrac {\ce{\textrm{v}}}{\ce{R}}}$$
-  
-El **movimiento circular** es un movimiento periódico, es decir, cada cierto tiempo, el móvil pasa por la misma posición.
+El **movimiento circular** es un movimiento periódico, es decir, cada cierto tiempo, el móvil pasa por la misma posición. Definiéndose magnitudes propias a los movimientos periódicos como son periodo y frecuencia:
 
 * **Periodo ($\ce{T}$):** Tiempo que tarda en dar una vuelta completa.
   
 * **Frecuencia ($f$):** Vueltas que da el móvil en un segundo. $f \ce{= \dfrac{\ce{1}}{\ce{T}} }$. Su unidad es el $\ce{s^{-1}}$ o hercio (Hz).
 
-![Velocidad y aceleración normal en el MCU](imagenes/tema05/mcu.png){ style="display: block; margin: 0 auto; width: 25%; height: auto;" }
 
-**Relación magnitudes lineales-angulares:**
+### **Relación magnitudes lineales-angulares:** {: .caja-subtitulo2 #no-toc}
+
+Si partimos de la velocidad lineal, $\ce{\textrm{v}}$: 
+
+$$ \ce{\textrm{v} = \dfrac {\ce{\Delta x}}{\ce{\Delta t}} = \dfrac {\ce{R * \Delta \theta}}{\ce{\Delta t}} = R * \omega } $$
 
 $$ \ce{\textrm{v} = \omega \cdot R }$$
 
-**Ecuación del movimiento circular uniforme**
+$$\ce{\omega \ = \dfrac {\ce{\textrm{v}}}{\ce{R}}}$$
+
+donde $\ce{\boldsymbol{\textrm{v}}}$ es la velocidad lineal, $\boldsymbol{\ce{a_N}}$ la aceleración normal, $\boldsymbol{\ce{R}}$, el radio de giro, $\boldsymbol{\ce{x}}$, el espacio recorrido y $\boldsymbol{\ce{t}}$, el tiempo transcurrido.
+
+### **Ecuación del movimiento circular uniforme** {: .caja-subtitulo2 #no-toc}
 
 Para encontrar la expresión de la ecuación del MCU podemos partir de la ecuación del MRU y de las relaciones entre magnitudes lineales y angulares, o bien partir de la definición de la velocidad angular.
 
@@ -409,7 +416,7 @@ A partir de la ecuación de posición del MRU.   $\ce{\quad \rightarrow \quad x 
 
 Dividiendo los dos miembros entre el radio (R).  $\ce{\quad \rightarrow \quad \dfrac {\ce{x}}{\ce{R}} = \dfrac {\ce{x_0}}{\ce{R}} + \dfrac {\ce{v*t}}{\ce{R}}}$
 
-La ecuación de posición del MCU resulta:
+La **ecuación de posición** del MCU resulta:
 
 <div class="arithmatex-box" style="
     width: fit-content;
