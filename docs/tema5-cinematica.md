@@ -104,9 +104,11 @@ Tanto el **desplazamiento** como el **espacio recorrido** son longitudes y se mi
 La <strong>velocidad</strong> es una magnitud vectorial que cuantifica el ritmo y la dirección a la cual se produce un movimiento. En el SI, se mide en metros por segundo ($\text{m}\cdot\text{s}^{-1}$).
 </div>
 
+Si para trasladarnos de una ciudad a otra que dista 100 km hemos tardado una hora, podemos pensar que nos hemos movido a una velocidad de $\ce{100 km * h^{-1}}$. Pero en el trayecto no habremos mantenido siempre este valor. Es necesario, entonces, distinguir entre velocidad media y velocidad instantánea.
+
 * **Velocidad media:** Es el cociente entre el desplazamiento del móvil ($\Delta\vec{r}$) y el tiempo invertido ($\Delta t$).
 
-    $$ \vec{v}_m = \frac{\Delta\vec{r}}{\Delta t} $$
+    $$ \vec{v}_m = \frac{\Delta\vec{r}}{\Delta t} = \frac{\vec{r}_{final} - \vec{r}_{inicial}}{t_{final} - t_{inicial}}  $$
 
 * **Velocidad instantánea:** Es la velocidad del móvil en un instante. Es un vector cuyo módulo podríamos observar en un velocímetro (celeridad).
 
