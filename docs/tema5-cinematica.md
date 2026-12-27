@@ -436,30 +436,66 @@ Has visto cómo hemos encontrado la ecuación del MCU a partir de la ecuación d
 
 ## **5. Las fuerzas y sus efectos sobre el movimiento**
 
-En física, la **fuerza** es una magnitud que nos permite medir las interacciones entre los cuerpos, así como sus efectos (cambios en el movimiento o deformaciones). Es una magnitud vectorial cuya unidad en el SI es el **newton (N)**: $1\,\text{N} = 1\,\text{kg}\cdot\text{m}\cdot\text{s}^{-2}$.
+En física, la **fuerza** es una magnitud que nos permite medir las interacciones entre los cuerpos, así como sus efectos (cambios en el movimiento o deformaciones). La parte de la física encargada del estudio de las fuerzas se denomina **dinámica**.
+
+Los **efectos** que pueden producir las fuerzas en los cuerpos son de dos tipos:
+
+* Producen cambios en el **movimiento**. 
+* Producen deformaciones en los **cuerpos**.
+
+La **fuerza** es una magnitud vectorial cuya unidad en el SI es el **newton (N)**: $1\,\text{N} = 1\,\text{kg}\cdot\text{m}\cdot\text{s}^{-2}$.
 
 ### **5.1. Fuerza elástica: ley de Hooke** {: .caja-subtitulo #no-toc}
 
-Los cuerpos elásticos se deforman al aplicar una fuerza pero recuperan su forma al cesar. La ley de Hooke establece que la deformación es directamente proporcional a la fuerza:
+Los **cuerpos elásticos** se deforman al aplicar una fuerza pero recuperan su forma al cesar. La **ley de Hooke** establece que la deformación es directamente proporcional a la fuerza:
 
-$$ \ce{F = -k \cdot \Delta x } $$
+<div class="arithmatex-box" style="
+    width: fit-content;
+    margin: 20px auto;
+    background-color: #f0f7ff; 
+    border: 1px solid #0056b3;
+    padding: 0px 10px; 
+    border-radius: 6px; 
+    box-shadow: 0 5px 15px rgba(0, 86, 179, 0.15);
+">
+    $$ \ce{F = -k \cdot \Delta x } $$
+</div>
 
 (Donde $\ce{k}$ es la constante elástica y el signo negativo indica que la fuerza recuperadora se opone a la deformación).
+
+Para medir fuerzas se puede utilizar el **dinamómetro**. 
 
 ![Dinamómetro: ley de Hooke](imagenes/tema05/ley_hooke.png){ style="display: block; margin: 0 auto; width: 15%; height: auto;" }
 
 ### **5.2. Composición de fuerzas: fuerza resultante** {: .caja-subtitulo #no-toc}
 
-La fuerza resultante ($\vec{F}_R$) es la suma vectorial de todas las fuerzas que actúan sobre un cuerpo: $\vec{F}_R = \sum \vec{F}$. Si no coinciden con los ejes, se descomponen usando trigonometría.
+Cuando sobre un cuerpo actúa más de una fuerza es útil usar el concepto de **fuerza resultante**.
+
+La **fuerza resultante** ($\vec{F}_R$) es la suma vectorial de todas las fuerzas que actúan sobre un cuerpo: $\vec{F}_R = \sum \vec{F}$. Si no coinciden con los ejes, se descomponen usando trigonometría.
 
 ![Fuerzas sobre una caja arrastrada con una cuerda](imagenes/tema05/composicion_fuerzas.png){ style="display: block; margin: 0 auto; width: 65%; height: auto;" }
 
 ### **5.3. Las leyes de Newton** {: .caja-subtitulo #no-toc}
 
-1. **Primera ley (Inercia):** Si sobre un cuerpo no actúa ninguna fuerza o la resultante es cero, el cuerpo se mantendrá en reposo o seguirá con MRU ($\vec{v} = \text{cte}$).
+Las **leyes de la dinámica** fueron compiladas y organizadas por el físico y matemático inglés **Isaac Newton** a finales del siglo XVII. Por eso son conocidas como leyes de Newton. 
+
+Hasta aquel momento se asociaba el movimiento a la presencia de fuerzas. El movimiento existía porque había una fuerza que lo mantenía. Si empujo un carro, este se mueve; si dejo de empujarlo, se detiene. 
+
+1. **Primera ley (Inercia):** Si sobre un cuerpo no actúa ninguna fuerza o la resultante es cero, el cuerpo se mantendrá en reposo o seguirá con movimiento rectilíneo uniforme, MRU ($\vec{v} = \text{cte}$).
+   
 2. **Segunda ley (Principio fundamental):** La existencia de una fuerza resultante distinta de cero produce una aceleración directamente proporcional a la fuerza:
 
-    $$ \vec{F}_R = m \cdot \vec{a} $$
+<div class="arithmatex-box" style="
+    width: fit-content;
+    margin: 20px auto;
+    background-color: #f0f7ff; 
+    border: 1px solid #0056b3;
+    padding: 0px 10px; 
+    border-radius: 6px; 
+    box-shadow: 0 5px 15px rgba(0, 86, 179, 0.15);
+">
+    $$ \ce{\vec{F}_R = m \cdot \vec{a}} $$
+</div>
 
 3. **Tercera ley (Acción y reacción):** En las interacciones entre dos cuerpos, a toda fuerza "acción" se opone otra igual en módulo y dirección, pero de sentido contrario, "reacción". Actúan sobre cuerpos diferentes, por lo que no se anulan.
 
@@ -468,7 +504,7 @@ La fuerza resultante ($\vec{F}_R$) es la suma vectorial de todas las fuerzas que
 ![Tercera ley de Newton: acción y reacción entre cohete y gases](imagenes/tema05/newton3.png){ style="display: inline-block; vertical-align: middle; width: 44%; height: auto;" }
 {: style="text-align: center;" }
 
-### 5.4. Fuerzas cotidianas {: .caja-subtitulo #no-toc}
+### **5.4. Fuerzas cotidianas** {: .caja-subtitulo #no-toc}
 
 * **Peso ($P$):** Fuerza con la que la Tierra atrae a los cuerpos. $P = m \cdot g$. Siempre dirigida hacia el centro de la Tierra.
 * **Normal ($N$):** Fuerza perpendicular a la superficie de contacto.
