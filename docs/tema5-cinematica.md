@@ -1,6 +1,10 @@
 # Tema 5: El movimiento. Cinemática y dinámica
 
-## **1. Las magnitudes vectoriales**
+## **1. Introducción**
+
+En esta unidad vamos a introducirnos en el mundo de la física, concretamente estudiaremos el movimiento y sus causas. Veremos qué implica el movimiento y las magnitudes que lo describen (**cinemática**) para, posteriormente, establecer las magnitudes que originan ese movimiento (**dinámica**).
+
+## **2. Las magnitudes vectoriales**
 
 Cuando decimos que 1 L de agua tiene una masa de 1 kg, hemos definido perfectamente cuál es la masa y cuál es el volumen de esta cantidad de agua. En cambio, si nos dicen que tenemos que ir a un lugar que está situado a 2 km de nuestra posición, sin más, tendremos muchas dificultades para localizar el lugar indicado.
 
@@ -12,9 +16,8 @@ Hay magnitudes que quedan perfectamente definidas por su valor numérico y por l
 
 Cuando trabajamos con vectores, podemos hacerlo en una, dos o tres dimensiones. Las componentes de un vector en un sistema de referencia cartesiano son las proyecciones del vector sobre los ejes de coordenadas.
 
-![...](imagenes/tema04/ecuacion.png){ style="display: block; margin: 0 auto; width: 75%; height: auto;" }
-{ style="display: block; margin: 0 auto; width: 75%; height: auto;" }
-*(Imagen: Vector velocidad del avión con sus componentes y módulo)*
+![...](imagenes/tema05/vector.png){ style="display: block; margin: 0 auto; width: 95%; height: auto;" }
+
 
 ### B. Operaciones con vectores {: .caja-subtitulo #no-toc}
 
@@ -34,7 +37,7 @@ $\vec{a}+\vec{b}=(4+4, 3-3)=(8,0)\,\text{N}$
 
 
 
-## **2. Las magnitudes del movimiento**
+## **3. Las magnitudes del movimiento**
 
 El estudio de la física se inicia con el estudio del movimiento. El movimiento está presente en todos los actos de nuestra vida, pero ¿qué es el movimiento?
 
@@ -86,7 +89,7 @@ La <strong>aceleración</strong> es una magnitud vectorial que cuantifica el rit
 
 
 
-## **3. Los principales tipos de movimiento**
+## **4. Los principales tipos de movimiento**
 
 Combinando las distintas trayectorias y las características de la velocidad, podemos distinguir distintos tipos de movimientos.
 
@@ -144,9 +147,7 @@ $$ v = \omega \cdot R $$
 **Ecuación de posición angular:**
 $$ \theta = \theta_0 + \omega\cdot(t - t_0) $$
 
-
-
-## **4. Las fuerzas y sus efectos sobre el movimiento**
+## **5. Las fuerzas y sus efectos sobre el movimiento**
 
 En física, la fuerza es una magnitud que nos permite medir las interacciones entre los cuerpos, así como sus efectos (cambios en el movimiento o deformaciones). Es una magnitud vectorial cuya unidad en el SI es el **newton (N)**: $1\,\text{N} = 1\,\text{kg}\cdot\text{m}\cdot\text{s}^{-2}$.
 
