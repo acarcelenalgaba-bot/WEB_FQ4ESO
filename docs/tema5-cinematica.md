@@ -404,16 +404,16 @@ $$ \ce{\textrm{v} = \omega \cdot R }$$
 **Ecuación del movimiento circular uniforme**
 
 <div class="arithmatex-box" style="
-        background-color: #f0f7ff; 
-        border: 1px solid #0056b3;
-        padding: 0px 15px; 
-        border-radius: 6px; 
-        box-shadow: 0 5px 15px rgba(0, 86, 179, 0.15);
-    ">
-        $$ \ce{\theta \ = \theta_0 + \omega \cdot (t - t_0) }$$
+    width: fit-content;
+    margin: 20px auto;
+    background-color: #f0f7ff; 
+    border: 1px solid #0056b3;
+    padding: 0px 10px; 
+    border-radius: 6px; 
+    box-shadow: 0 5px 15px rgba(0, 86, 179, 0.15);
+">
+    $$ \ce{\theta \ = \theta_0 + \omega \cdot t }$$
 </div>
-
-
 
 ## **5. Las fuerzas y sus efectos sobre el movimiento**
 
