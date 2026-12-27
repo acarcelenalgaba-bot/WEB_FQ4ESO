@@ -4,7 +4,7 @@
 
 Cuando decimos que 1 L de agua tiene una masa de 1 kg, hemos definido perfectamente cuál es la masa y cuál es el volumen de esta cantidad de agua. En cambio, si nos dicen que tenemos que ir a un lugar que está situado a 2 km de nuestra posición, sin más, tendremos muchas dificultades para localizar el lugar indicado.
 
-<div style="background-color: #e6f7ff; border-left: 5px solid #1890ff; padding: 12px 16px; border-radius: 4px; color: #000000;">
+<div style="background-color: #e6f7ff; padding: 12px 16px; border-radius: 4px; color: #000000;">
 Hay magnitudes que quedan perfectamente definidas por su valor numérico y por la unidad empleada. Estas son las <strong>magnitudes escalares</strong>. Por el contrario, existen otras magnitudes que necesitan, además, una dirección, un sentido y un punto de aplicación. Estas son las <strong>magnitudes vectoriales</strong>, y se representan mediante vectores.
 </div>
 
@@ -12,6 +12,7 @@ Hay magnitudes que quedan perfectamente definidas por su valor numérico y por l
 
 Cuando trabajamos con vectores, podemos hacerlo en una, dos o tres dimensiones. Las componentes de un vector en un sistema de referencia cartesiano son las proyecciones del vector sobre los ejes de coordenadas.
 
+![...](imagenes/tema04/ecuacion.png){ style="display: block; margin: 0 auto; width: 75%; height: auto;" }
 { style="display: block; margin: 0 auto; width: 75%; height: auto;" }
 *(Imagen: Vector velocidad del avión con sus componentes y módulo)*
 
