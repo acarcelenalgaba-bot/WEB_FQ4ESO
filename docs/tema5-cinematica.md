@@ -2,40 +2,62 @@
 
 ## **1. Introducción**
 
-En esta unidad vamos a introducirnos en el mundo de la física, concretamente estudiaremos el movimiento y sus causas. Veremos qué implica el movimiento y las magnitudes que lo describen (**cinemática**) para, posteriormente, establecer las magnitudes que originan ese movimiento (**dinámica**).
+En esta unidad vamos a introducirnos en el mundo de la **física**, concretamente estudiaremos el movimiento y sus causas. Veremos qué implica el movimiento y las magnitudes que lo describen (**cinemática**) para, posteriormente, establecer las magnitudes que originan ese movimiento (**dinámica**).
 
 ## **2. Las magnitudes vectoriales**
 
 Cuando decimos que 1 L de agua tiene una masa de 1 kg, hemos definido perfectamente cuál es la masa y cuál es el volumen de esta cantidad de agua. En cambio, si nos dicen que tenemos que ir a un lugar que está situado a 2 km de nuestra posición, sin más, tendremos muchas dificultades para localizar el lugar indicado.
 
 <div style="background-color: #e6f7ff; padding: 12px 16px; border-radius: 4px; color: #000000;">
-Hay magnitudes que quedan perfectamente definidas por su valor numérico y por la unidad empleada. Estas son las <strong>magnitudes escalares</strong>. Por el contrario, existen otras magnitudes que necesitan, además, una dirección, un sentido y un punto de aplicación. Estas son las <strong>magnitudes vectoriales</strong>, y se representan mediante vectores.
+Hay magnitudes que quedan perfectamente definidas por su valor numérico y por la unidad empleada. Estas son las <strong>magnitudes escalares</strong>. Por el contrario, existen otras magnitudes que necesitan, además, una dirección, un sentido y un punto de aplicación. Estas son las <strong>magnitudes vectoriales</strong>, y se representan mediante <strong>vectores</strong>.
 </div>
 
-### A. Dimensiones y componentes de un vector {: .caja-subtitulo #no-toc}
+### **A. Dimensiones y componentes de un vector** {: .caja-subtitulo #no-toc}
 
-Cuando trabajamos con vectores, podemos hacerlo en una, dos o tres dimensiones. Las componentes de un vector en un sistema de referencia cartesiano son las proyecciones del vector sobre los ejes de coordenadas.
+Cuando trabajamos con vectores, podemos hacerlo en una, dos o tres dimensiones. Las **componentes** de un vector en un sistema de referencia cartesiano son las proyecciones del vector sobre los ejes de coordenadas.
 
 ![...](imagenes/tema05/vector.png){ style="display: block; margin: 0 auto; width: 95%; height: auto;" }
 
-
-### B. Operaciones con vectores {: .caja-subtitulo #no-toc}
+### **B. Operaciones con vectores** {: .caja-subtitulo #no-toc}
 
 Vamos ahora a recordar cómo se realizan algunas operaciones con vectores.
+
+**Método numérico:** 
+
+| Suma de vectores | Resta de vectores | Producto de un número por un vector |
+| : | : | : |
+| Se suman las componentes de los vectores: $\vec{a}+\vec{b}=(a_x+b_x, a_y+b_y)$ | Se restan las componentes de los vectores: $\vec{a}-\vec{b}=(a_x-b_x, a_y-b_y)$ | Sus componentes se calculan multiplicándolas por el escalar: $n\cdot\vec{a}=(n\cdot a_x, n\cdot a_y)$ |
+
+**Método gráfico**
 
 | Suma de vectores | Resta de vectores | Producto de un número por un vector |
 | : | : | : |
 | Se traslada el vector $\vec{b}$ al extremo final del vector $\vec{a}$. La suma corresponde al vector que une el origen de $\vec{a}$ con el extremo de $\vec{b}$. | Se dibuja el opuesto del segundo vector $-\vec{b}$ y se suma al primero: $\vec{a}+(-\vec{b})$ | Multiplicar un vector por un escalar equivale a multiplicar su módulo (longitud) por ese número. |
-| **Gráficamente:** Se suman las componentes de los vectores: $\vec{a}+\vec{b}=(a_x+b_x, a_y+b_y)$ | **Gráficamente:** Se restan las componentes de los vectores: $\vec{a}-\vec{b}=(a_x-b_x, a_y-b_y)$ | **Analíticamente:** Sus componentes se calculan multiplicándolas por el escalar: $n\cdot\vec{a}=(n\cdot a_x, n\cdot a_y)$ |
 
-**Ejemplo resuelto:**
-1. Dos coches tiran de un avión por una pista según el dibujo. Determina el vector resultante de forma gráfica y numérica.
-* **Solución:**
-En la resolución gráfica es fácil colocar el vector $\vec{b}$ a continuación del $\vec{a}$ y unir el origen del primero con el extremo del segundo. Otra alternativa es construir el paralelogramo y marcar la diagonal principal. Para la resolución numérica hay que combinar las coordenadas:
-$\vec{a}=(4,3)\,\text{N} \quad \vec{b}=(4,-3)\,\text{N}$
-$\vec{a}+\vec{b}=(4+4, 3-3)=(8,0)\,\text{N}$
+![...](imagenes/tema05/operaciones.png){ style="display: block; margin: 0 auto; width: 95%; height: auto;" }
 
+### **Ejemplo resuelto:** {: .caja-subtitulo2}
 
+Dos coches tiran de un avión por una pista según el dibujo. Determina el vector resultante de forma gráfica y numérica.
+   
+![...](imagenes/tema05/avion1.png){ style="display: block; margin: 0 auto; width: 60%; height: auto;" }
+
+**Solución:**
+
+En la resolución gráfica es fácil colocar el vector $\vec{b}$ a continuación del $\vec{a}$ y unir el origen del primero con el extremo del segundo. Otra alternativa es construir el paralelogramo y marcar la diagonal principal. 
+
+![...](imagenes/tema05/avion2.png){ style="display: block; margin: 0 auto; width: 60%; height: auto;" }
+
+Para la resolución numérica hay que combinar las coordenadas:
+
+$$
+\left.
+\begin{array}{l}
+\vec{a} = (4, 3)\,\text{N} \\
+\vec{b} = (4, -3)\,\text{N}
+\end{array}
+\right\} \quad \vec{a} + \vec{b} = (4+4, 3-3) = (8, 0)\,\text{N}
+$$
 
 ## **3. Las magnitudes del movimiento**
 
