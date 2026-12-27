@@ -67,7 +67,7 @@ El estudio de la física se inicia con el estudio del movimiento. El movimiento 
 El <strong>movimiento</strong> es la variación de la <strong>posición</strong> respecto a un punto que consideramos <strong>fijo</strong>.
 </div>
 
-### **A. El sistema de referencia y la posición** {: .caja-subtitulo #no-toc}
+### **3.1. El sistema de referencia y la posición** {: .caja-subtitulo #no-toc}
 
 <div style="background-color: #e6f7ff;  padding: 12px 16px; border-radius: 4px; color: #000000;">
 El <strong>sistema de referencia (SR)</strong> es el conjunto formado por un punto fijo denominado <strong>origen de coordenadas</strong> y unas direcciones adecuadas conocidas como <strong>ejes</strong> que permiten definir la posición de un objeto mediante las coordenadas que ocupa respecto del origen.
@@ -80,7 +80,7 @@ La posición de un objeto móvil se expresa mediante las coordenadas que ocupa e
 
 ![...](imagenes/tema05/sistema_referencia_cartesiano.png){ style="display: block; margin: 0 auto; width: 80%; height: auto;" }
 
-### **B. Trayectoria, espacio recorrido y desplazamiento** {: .caja-subtitulo #no-toc}
+### **3.2. Trayectoria, espacio recorrido y desplazamiento** {: .caja-subtitulo #no-toc}
 
 Vamos a estudiar estas magnitudes con ayuda de una avión de papel:
 
@@ -98,7 +98,7 @@ El **tipo de trayectoria** nos permite distinguir entre movimientos **rectilíne
 
 Tanto el **desplazamiento** como el **espacio recorrido** son longitudes y se miden en unidades de longitud, en el SI en metros (m).
 
-### **C. La velocidad** {: .caja-subtitulo #no-toc}
+### **3.3. La velocidad** {: .caja-subtitulo #no-toc}
 
 <div style="background-color: #e6f7ff;  padding: 12px 16px; border-radius: 4px; color: #000000;">
 La <strong>velocidad</strong> es una magnitud vectorial que cuantifica el ritmo y la dirección a la cual se produce un movimiento. En el SI, se mide en metros por segundo ($\text{m}\cdot\text{s}^{-1}$).
@@ -120,46 +120,89 @@ Si para trasladarnos de una ciudad a otra que dista 100 km hemos tardado una hor
     $$ \vec{v}_m = \frac{\Delta\vec{r}}{\Delta t} = \frac{\vec{r}_{final} - \vec{r}_{inicial}}{t_{final} - t_{inicial}}  $$
 </div>
 
-
 * **Velocidad instantánea:** Es la velocidad del móvil en un instante. Es un vector cuyo módulo podríamos observar en un velocímetro (celeridad).
 
 ![Velocidad media e instantánea de un coche](imagenes/tema05/velocidad.png){ style="display: block; margin: 0 auto; width: 45%; height: auto;" }
 
-### D. La aceleración {: .caja-subtitulo #no-toc}
+### **3.4. La aceleración** {: .caja-subtitulo #no-toc}
+
+Siempre que iniciamos un movimiento, aumentamos o disminuimos la celeridad (modulo de la velocidad) o cambiamos de dirección, estamos variando la velocidad. Cuando variamos la velocidad, necesitamos una nueva magnitud que mida esta variación. Esta magnitud es la **aceleración**.
 
 <div style="background-color: #e6f7ff;  padding: 12px 16px; border-radius: 4px; color: #000000;">
 La <strong>aceleración</strong> es una magnitud vectorial que cuantifica el ritmo y dirección a la cual se produce la variación de velocidad. Su unidad en el SI es el metro partido por segundo al cuadrado ($\text{m}\cdot\text{s}^{-2}$).
 </div>
 
-**Componentes de la aceleración (intrínsecas):**
+**a)** **Aceleración instantánea y aceleración media** 
+
+Al igual que en el caso de la velocidad, podemos distinguir entre aceleración instantánea y aceleración media. 
+
+La **aceleración media** la calculamos como el cociente entre la variación de la velocidad ($\ce{\Delta \vec{v}}$) y el tiempo empleado en producirla ($\ce{\Delta t}$): 
+
+<div class="arithmatex-box" style="
+    width: fit-content;
+    margin: 20px auto;
+    background-color: #f0f7ff; 
+    border: 1px solid #0056b3;
+    padding: 0px 10px; 
+    border-radius: 6px; 
+    box-shadow: 0 5px 15px rgba(0, 86, 179, 0.15);
+">
+    $$ \vec{a}_{media} = \frac{\Delta\vec{v}}{\Delta t} = \frac{\vec{v}_{final} - \vec{v}_{inicial}}{t_{final} - t_{inicial}}  $$
+</div>
+
+La **aceleración instantánea** es la aceleración que lleva un móvil en un instante. Podríamos calcularla midiendo la variación de velocidades en intervalos de tiempo cada vez más pequeños hasta hacerlo en un tiempo casi igual a cero. 
+
+![...](imagenes/tema05/aceleracion_instantanea.png){ style="display: block; margin: 0 auto; width: 35%; height: auto;" }
+
+**b)** **Componentes de la aceleración (intrínsecas):**
+
+Si consideramos que la velocidad tiene dos partes, **celeridad** (módulo) y **dirección**, podemos descomponer el vector aceleración en dos: una que se encargue de medir la variación de la celeridad y otra que se encargue de la variación de la dirección. 
+
+Son las componentes intrínsecas de la aceleración. 
 
 1. **Aceleración tangencial ($a_t$):** Mide la variación de la celeridad (módulo de la velocidad).
 
-    $$ a_t = \frac{\Delta v}{\Delta t} $$
+    $$ \ce{a_t = \frac{\Delta v}{\Delta t} } $$
 
 2. **Aceleración normal o centrípeta ($a_n$):** Mide la variación de la dirección. Es perpendicular a la trayectoria.
 
-    $$ a_n = \frac{v^2}{R} $$
+    $$ \ce{a_n = \frac{v^2}{R} } $$
 
 ![Lanzador de disco: aceleración tangencial y normal](imagenes/tema05/aceleracion_intrinsecas.png){ style="display: block; margin: 0 auto; width: 65%; height: auto;" }
-
-
 
 ## **4. Los principales tipos de movimiento**
 
 Combinando las distintas trayectorias y las características de la velocidad, podemos distinguir distintos tipos de movimientos.
 
-### A. Movimiento rectilíneo uniforme (MRU) {: .caja-subtitulo #no-toc}
+### **4.1. Movimiento rectilíneo uniforme (MRU)** {: .caja-subtitulo #no-toc}
 
-En el MRU, el vector velocidad no varía. Esto quiere decir que la celeridad es constante y que la trayectoria es rectilínea.
+En el movimiento rectilínea uniforme (**MRU**) el vector velocidad no varía. Esto quiere decir que la **celeridad** es **constante** y que la **trayectoria** es **rectilínea**.
 
-**Ecuación del movimiento:**
+### **Ecuación del movimiento:** {: .caja-subtitulo2}
 
-$$ x = x_0 + v\cdot(t - t_0) $$
+A partir de la definición de velocidad media se deduce la ecuación del MRU.
 
-*(Si $t_0 = 0$, entonces $x = x_0 + v\cdot t$)*
+Al ser la velocidad constante la velocidad media coincide con la velocidad instantanea.
 
-**Gráficas:**
+$$ \ce{\textrm{v} = \dfrac{\ce{\Delta x}}{\ce{\Delta t}} = \dfrac{\ce{x - x_0}}{\ce{t - t_0}} } $$
+
+$$ \ce{x - x_0 = \textrm{v} * (t - t_0) } $$
+
+<div class="arithmatex-box" style="
+    width: fit-content;
+    margin: 20px auto;
+    background-color: #f0f7ff; 
+    border: 1px solid #0056b3;
+    padding: 0px 10px; 
+    border-radius: 6px; 
+    box-shadow: 0 5px 15px rgba(0, 86, 179, 0.15);
+">
+    $$ \ce{x = x_0 + v\cdot(t - t_0)} $$
+</div>
+
+Si $\ce{t_0 = 0}$, entonces $\ce{x = x_0 + v\cdot t}$
+
+### **Gráficas en MRU:** {: .caja-subtitulo2}
 
 * **Posición-tiempo ($x$-$t$):** Línea recta. La pendiente es la velocidad.
 * **Velocidad-tiempo ($v$-$t$):** Línea horizontal ($v = \text{cte}$).
@@ -168,45 +211,145 @@ $$ x = x_0 + v\cdot(t - t_0) $$
 ![Gráfica velocidad-tiempo del MRU](imagenes/tema05/mru_vt.png){ style="display: inline-block; vertical-align: middle; width: 40%; height: auto;" }
 {: style="text-align: center;" }
 
-### B. Movimiento rectilíneo uniformemente acelerado (MRUA) {: .caja-subtitulo #no-toc}
+### **4.2. Movimiento rectilíneo uniformemente acelerado (MRUA)** {: .caja-subtitulo #no-toc}
 
 En el MRUA, la celeridad aumenta de forma uniforme, la dirección se mantiene, la aceleración tangencial es constante y la normal vale cero.
 
-**Ecuaciones del movimiento:**
+### **Ecuaciones del movimiento:** {: .caja-subtitulo2}
 
-$$
-\begin{aligned}
-v &= v_0 + a\cdot(t - t_0) \\
-x &= x_0 + v_0\cdot(t - t_0) + \frac{1}{2}\cdot a\cdot(t - t_0)^2
-\end{aligned}
-$$
+En este movimiento necesitamos dos ecuaciones: una para la **posición** y otra para la **velocidad**.
 
-**Gráficas:**
+La **ecuación de velocidad** del MRUA se obtiene de la ecuación de la aceleración tangencial :
+
+$$ \ce{a = \dfrac{\ce{\Delta v}}{\ce{\Delta t}} = \dfrac{\ce{\textrm{v} - v_0}}{\ce{t - t_0}} } $$
+
+$$ \ce{\textrm{v} - v_0 = a  * (t - t_0) \quad \rightarrow \quad \textrm{v} = v_0 + a  * (t - t_0)} $$
+
+La **ecuación de la posición** del MRUA se obtiene de la definición de la velocidad media:
+
+$$\ce{x = x_0 + v_0\cdot(t - t_0) + \dfrac{1}{2}\cdot a\cdot(t - t_0)^2}$$
+
+Si ponemos el tiempo en marcha cuando se inicia el MRUA ($\ce{t_0 = 0}$) se simplifican las ecuaciones como:
+
+<div style="
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    margin: 20px auto;
+    width: fit-content;
+">
+    <!-- Primera caja: Posición -->
+    <div class="arithmatex-box" style="
+        background-color: #f0f7ff; 
+        border: 1px solid #0056b3;
+        padding: 0px 15px; 
+        border-radius: 6px; 
+        box-shadow: 0 5px 15px rgba(0, 86, 179, 0.15);
+    ">
+        $$\ce{x = x_0 + v_0 \cdot t + \dfrac{1}{2}\cdot a \cdot t^2}$$
+    </div>
+
+    <!-- Segunda caja: Velocidad -->
+    <div class="arithmatex-box" style="
+        background-color: #f0f7ff; 
+        border: 1px solid #0056b3;
+        padding: 0px 15px; 
+        border-radius: 6px; 
+        box-shadow: 0 5px 15px rgba(0, 86, 179, 0.15);
+    ">
+        $$\ce{\textrm{v} = v_0 + a \cdot t}$$
+    </div>
+</div>
+
+### **Gráficas en MRUA:** {: .caja-subtitulo2}
 
 * **Posición-tiempo:** Parábola.
 * **Velocidad-tiempo:** Recta con pendiente (la pendiente es la aceleración).
-* **Aceleración-tiempo:** Recta horizontal ($a = \text{cte}$).
+* **Aceleración-tiempo:** Recta horizontal ($\ce{a = cte}$).
 
 ![Gráfica posición-tiempo del MRUA](imagenes/tema05/mrua_xt.png){ style="display: inline-block; vertical-align: middle; width: 31%; height: auto;" }
 ![Gráfica velocidad-tiempo del MRUA](imagenes/tema05/mrua_vt.png){ style="display: inline-block; vertical-align: middle; width: 31%; height: auto;" }
 ![Gráfica aceleración-tiempo del MRUA](imagenes/tema05/mrua_at.png){ style="display: inline-block; vertical-align: middle; width: 31%; height: auto;" }
 {: style="text-align: center;" }
 
-**Caída libre y lanzamiento vertical:**
-Es un caso particular de MRUA en el eje $Y$ debido a la aceleración de la gravedad ($g \approx 9,8 \, \text{m}\cdot\text{s}^{-2}$).
+### **4.3. Caída libre y lanzamiento vertical:** {: .caja-subtitulo #no-toc}
 
-$$
-\begin{aligned}
-h &= h_0 + v_0\cdot t - \frac{1}{2}\cdot g\cdot t^2 \\
-v &= v_0 - g\cdot t
-\end{aligned}
-$$
+Es un caso particular de MRUA en el eje $\ce{Y}$ debido a la aceleración de la gravedad ($\ce{g \approx 9,8 \ m \cdot s^{-2}}$).
+
+Tomando **velocidad positiva** cuando **sube** y **velocidad negativa** cuando **baja** nos queda:
+
+<div style="
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    margin: 20px auto;
+    width: fit-content;
+">
+    <!-- Primera caja: Posición -->
+    <div class="arithmatex-box" style="
+        background-color: #f0f7ff; 
+        border: 1px solid #0056b3;
+        padding: 0px 15px; 
+        border-radius: 6px; 
+        box-shadow: 0 5px 15px rgba(0, 86, 179, 0.15);
+    ">
+         $$\ce{h = h_0 + v_o * t - \dfrac {1}{2} * g * t^2}$$
+    </div>
+
+    <!-- Segunda caja: Velocidad -->
+    <div class="arithmatex-box" style="
+        background-color: #f0f7ff; 
+        border: 1px solid #0056b3;
+        padding: 0px 15px; 
+        border-radius: 6px; 
+        box-shadow: 0 5px 15px rgba(0, 86, 179, 0.15);
+    ">
+         $$\ce{\textrm{v} = v_0 - g \cdot t}$$
+    </div>
+</div>
+
+donde la aceleración es $\ce{-g}$.
 
 ![Salto inicial de baloncesto: lanzamiento vertical](imagenes/tema05/lanzamiento_vertical.png){ style="display: block; margin: 0 auto; width: 40%; height: auto;" }
 
-### C. Movimiento circular uniforme (MCU) {: .caja-subtitulo #no-toc}
+Si la **velocidad inicial** es **nula**, tenemos la **caída libre**. Las expresiones anteriores quedan:
 
-El MCU es un movimiento curvilíneo cuya trayectoria es una circunferencia y el módulo de su velocidad es constante. Implica que $a_t = 0$ y $a_n = \text{cte}$.
+<div style="
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    margin: 20px auto;
+    width: fit-content;
+">
+    <!-- Primera caja: Posición -->
+    <div class="arithmatex-box" style="
+        background-color: #f0f7ff; 
+        border: 1px solid #0056b3;
+        padding: 0px 15px; 
+        border-radius: 6px; 
+        box-shadow: 0 5px 15px rgba(0, 86, 179, 0.15);
+    ">
+         $$\ce{h = h_0 - \dfrac {1}{2} * g * t^2}$$
+    </div>
+
+    <!-- Segunda caja: Velocidad -->
+    <div class="arithmatex-box" style="
+        background-color: #f0f7ff; 
+        border: 1px solid #0056b3;
+        padding: 0px 15px; 
+        border-radius: 6px; 
+        box-shadow: 0 5px 15px rgba(0, 86, 179, 0.15);
+    ">
+         $$\ce{\textrm{v} = - g \cdot t}$$
+    </div>
+</div>
+
+### **4.4. Movimiento circular uniforme (MCU)** {: .caja-subtitulo #no-toc}
+
+El MCU es un movimiento curvilíneo cuya trayectoria es una circunferencia y el módulo de su velocidad es constante. Implica que $\ce{a_t = 0}$ y $\ce{a_n = cte}$.
 
 ![Velocidad y aceleración normal en el MCU](imagenes/tema05/mcu.png){ style="display: block; margin: 0 auto; width: 35%; height: auto;" }
 
