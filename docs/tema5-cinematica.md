@@ -36,7 +36,7 @@ Vamos ahora a recordar cómo se realizan algunas operaciones con vectores.
 
 ![...](imagenes/tema05/operaciones.png){ style="display: block; margin: 0 auto; width: 95%; height: auto;" }
 
-### **Ejemplo resuelto:** {: .caja-subtitulo2}
+### **Ejemplo resuelto:** {: .caja-subtitulo2 #no-toc}
 
 Dos coches tiran de un avión por una pista según el dibujo. Determina el vector resultante de forma gráfica y numérica.
    
@@ -178,7 +178,7 @@ Combinando las distintas trayectorias y las características de la velocidad, po
 
 En el movimiento rectilínea uniforme (**MRU**) el vector velocidad no varía. Esto quiere decir que la **celeridad** es **constante** y que la **trayectoria** es **rectilínea**.
 
-### **Ecuación del movimiento:** {: .caja-subtitulo2}
+### **Ecuación del movimiento:** {: .caja-subtitulo2 #no-toc}
 
 A partir de la definición de velocidad media se deduce la ecuación del MRU.
 
@@ -202,7 +202,7 @@ $$ \ce{x - x_0 = \textrm{v} * (t - t_0) } $$
 
 Si $\ce{t_0 = 0}$, entonces $\ce{x = x_0 + v\cdot t}$
 
-### **Gráficas en MRU:** {: .caja-subtitulo2}
+### **Gráficas en MRU:** {: .caja-subtitulo2 #no-toc}
 
 * **Posición-tiempo ($x$-$t$):** Línea recta. La pendiente es la velocidad.
 * **Velocidad-tiempo ($v$-$t$):** Línea horizontal ($v = \text{cte}$).
@@ -215,7 +215,7 @@ Si $\ce{t_0 = 0}$, entonces $\ce{x = x_0 + v\cdot t}$
 
 En el MRUA, la celeridad aumenta de forma uniforme, la dirección se mantiene, la aceleración tangencial es constante y la normal vale cero.
 
-### **Ecuaciones del movimiento:** {: .caja-subtitulo2}
+### **Ecuaciones del movimiento:** {: .caja-subtitulo2 #no-toc}
 
 En este movimiento necesitamos dos ecuaciones: una para la **posición** y otra para la **velocidad**.
 
@@ -279,7 +279,7 @@ Si ponemos el tiempo en marcha cuando se inicia el MRUA ($\ce{t_0 = 0}$) se simp
     </div>
 </div>
 
-### **Gráficas en MRUA:** {: .caja-subtitulo2}
+### **Gráficas en MRUA:** {: .caja-subtitulo2 #no-toc}
 
 * **Posición-tiempo:** Parábola.
 * **Velocidad-tiempo:** Recta con pendiente (la pendiente es la aceleración).
@@ -378,12 +378,12 @@ El **movimiento circular uniforme (MCU)** es un movimiento curvilíneo cuya tray
 
 Como se observa en la gráfica de la trayectoria del movimiento circular, aunque el movimiento tiene dos dimensiones, podemos transformarlo en un movimiento en una sola dimensión si consideramos el **ángulo** que forma el vector posición con uno de los ejes ($\ce{\theta}$, ya que el módulo del vector posición no varía. En el SI el **ángulo** se mide en **radianes**. 
 
-Se define radián como el ángulo cuyo arco tiene la misma longitud que el radio.
+Se define **radián** como el ángulo cuyo arco tiene la misma longitud que el radio.
 
 * **Ángulo ($\theta$):** 
   Dividiendo el espacio recorrido por el radio de la curvatura, tenemos el ángulo recorrido que se mide en radianes:
 
-$$\ce{\quad \theta \ = \dfrac{\ce{s}}{\ce{R}}}$$
+$$\ce{\quad \theta \ = \dfrac{\ce{x}}{\ce{R}}}$$
 
 * **Velocidad angular ($\omega$):** $\ce{\quad \omega \ = \dfrac{\ce{\Delta\theta}}{\ce{\Delta t}} \quad }$ (rad/s)
 
@@ -403,6 +403,14 @@ $$ \ce{\textrm{v} = \omega \cdot R }$$
 
 **Ecuación del movimiento circular uniforme**
 
+Para encontrar la expresión de la ecuación del MCU podemos partir de la ecuación del MRU y de las relaciones entre magnitudes lineales y angulares, o bien partir de la definición de la velocidad angular.
+
+A partir de la ecuación de posición del MRU.   $\ce{\quad \rightarrow \quad x = x_0 + v*t}$
+
+Dividiendo los dos miembros entre el radio (R).  $\ce{\quad \rightarrow \quad \dfrac {\ce{x}}{\ce{R}} = \dfrac {\ce{x_0}}{\ce{R}} + \dfrac {\ce{v*t}}{\ce{R}}}$
+
+La ecuación de posición del MCU resulta:
+
 <div class="arithmatex-box" style="
     width: fit-content;
     margin: 20px auto;
@@ -415,27 +423,31 @@ $$ \ce{\textrm{v} = \omega \cdot R }$$
     $$ \ce{\theta \ = \theta_0 + \omega \cdot t }$$
 </div>
 
+**Piensa y razona.**
+
+Has visto cómo hemos encontrado la ecuación del MCU a partir de la ecuación del MRU. ¿Te ves capaz de conseguirla a partir de la definición de $\ce{\omega}$?
+
 ## **5. Las fuerzas y sus efectos sobre el movimiento**
 
-En física, la fuerza es una magnitud que nos permite medir las interacciones entre los cuerpos, así como sus efectos (cambios en el movimiento o deformaciones). Es una magnitud vectorial cuya unidad en el SI es el **newton (N)**: $1\,\text{N} = 1\,\text{kg}\cdot\text{m}\cdot\text{s}^{-2}$.
+En física, la **fuerza** es una magnitud que nos permite medir las interacciones entre los cuerpos, así como sus efectos (cambios en el movimiento o deformaciones). Es una magnitud vectorial cuya unidad en el SI es el **newton (N)**: $1\,\text{N} = 1\,\text{kg}\cdot\text{m}\cdot\text{s}^{-2}$.
 
-### A. Fuerza elástica: ley de Hooke {: .caja-subtitulo #no-toc}
+### **5.1. Fuerza elástica: ley de Hooke** {: .caja-subtitulo #no-toc}
 
 Los cuerpos elásticos se deforman al aplicar una fuerza pero recuperan su forma al cesar. La ley de Hooke establece que la deformación es directamente proporcional a la fuerza:
 
-$$ F = -k \cdot \Delta x $$
+$$ \ce{F = -k \cdot \Delta x } $$
 
-*(Donde $k$ es la constante elástica y el signo negativo indica que la fuerza recuperadora se opone a la deformación).*
+(Donde $\ce{k}$ es la constante elástica y el signo negativo indica que la fuerza recuperadora se opone a la deformación).
 
 ![Dinamómetro: ley de Hooke](imagenes/tema05/ley_hooke.png){ style="display: block; margin: 0 auto; width: 15%; height: auto;" }
 
-### B. Composición de fuerzas: fuerza resultante {: .caja-subtitulo #no-toc}
+### **5.2. Composición de fuerzas: fuerza resultante** {: .caja-subtitulo #no-toc}
 
 La fuerza resultante ($\vec{F}_R$) es la suma vectorial de todas las fuerzas que actúan sobre un cuerpo: $\vec{F}_R = \sum \vec{F}$. Si no coinciden con los ejes, se descomponen usando trigonometría.
 
 ![Fuerzas sobre una caja arrastrada con una cuerda](imagenes/tema05/composicion_fuerzas.png){ style="display: block; margin: 0 auto; width: 65%; height: auto;" }
 
-### C. Las leyes de Newton {: .caja-subtitulo #no-toc}
+### **5.3. Las leyes de Newton** {: .caja-subtitulo #no-toc}
 
 1. **Primera ley (Inercia):** Si sobre un cuerpo no actúa ninguna fuerza o la resultante es cero, el cuerpo se mantendrá en reposo o seguirá con MRU ($\vec{v} = \text{cte}$).
 2. **Segunda ley (Principio fundamental):** La existencia de una fuerza resultante distinta de cero produce una aceleración directamente proporcional a la fuerza:
@@ -449,7 +461,7 @@ La fuerza resultante ($\vec{F}_R$) es la suma vectorial de todas las fuerzas que
 ![Tercera ley de Newton: acción y reacción entre cohete y gases](imagenes/tema05/newton3.png){ style="display: inline-block; vertical-align: middle; width: 44%; height: auto;" }
 {: style="text-align: center;" }
 
-### D. Fuerzas cotidianas {: .caja-subtitulo #no-toc}
+### 5.4. Fuerzas cotidianas {: .caja-subtitulo #no-toc}
 
 * **Peso ($P$):** Fuerza con la que la Tierra atrae a los cuerpos. $P = m \cdot g$. Siempre dirigida hacia el centro de la Tierra.
 * **Normal ($N$):** Fuerza perpendicular a la superficie de contacto.
@@ -472,69 +484,3 @@ La fuerza resultante ($\vec{F}_R$) es la suma vectorial de todas las fuerzas que
 ![Diagrama de fuerzas en un plano horizontal](imagenes/tema05/fuerzas_plano_horizontal.png){ style="display: inline-block; vertical-align: middle; width: 40%; height: auto;" }
 ![Diagrama de fuerzas en un plano inclinado](imagenes/tema05/fuerzas_plano_inclinado.png){ style="display: inline-block; vertical-align: middle; width: 42%; height: auto;" }
 {: style="text-align: center;" }
-
-
-
-## Actividades y Proyectos
-
-### Laboratorio en el aula: Principio fundamental de la dinámica {: .caja-subtitulo #no-toc}
-
-**Objetivo:** Comprobar la segunda ley de Newton ($F=m\cdot a$) analizando la relación entre la fuerza peso y la masa del portapesas que actúa como fuerza motriz de un carrito.
-
-**Material:** Carrito experimental, riel, polea fija, hilo inextensible, portapesas, juego de pesas, cronómetro, cinta métrica.
-
-![Montaje de la práctica con carrito, polea y portapesas](imagenes/tema05/practica_carrito.png){ style="display: block; margin: 0 auto; width: 55%; height: auto;" }
-
-**Procedimiento:**
-
-1. Calcula la masa del portapesas.
-2. Sitúa una determinada masa y calcula el tiempo que tarda el carro en recorrer un metro.
-3. Repite la medida 3 veces para cada masa y hazlo con al menos 5 masas distintas.
-4. Construye una tabla con los tiempos medios y calcula la aceleración usando $e = \frac{1}{2} a t^2$.
-5. Representa en una gráfica la aceleración frente a la masa del portapesas + pesas.
-
-### Mira a tu alrededor: Los siete minutos de terror {: .caja-subtitulo #no-toc}
-
-![Rover Perseverance en Marte](imagenes/tema05/perseverance.png){ style="display: block; margin: 0 auto; width: 60%; height: auto;" }
-
-El rover *Perseverance* de la NASA aterrizó en Marte tras 470 millones de kilómetros. Durante el aterrizaje, su velocidad pasó de 19.500 a 3 km/h en siete minutos.
-
-* **Cuestiones:**
-
-    a) ¿A qué se debe el aumento de temperatura mencionado en el texto?<br>
-    b) A la vista de los datos, ¿cuál será la aceleración que experimenta el *Perseverance*?<br>
-    c) ¿Crees que Marte tiene atmósfera? ¿En qué te basas?
-
-### Proyecto de investigación: ¿Fuerza centrí-qué? {: .caja-subtitulo #no-toc}
-
-Siempre que un cuerpo se mueve con movimiento circular posee aceleración. La aceleración centrípeta mide la variación en la dirección de la velocidad y posee sentido perpendicular a la trayectoria.
-Recordando que $a_n = \frac{v^2}{R}$, la segunda ley de Newton nos lleva a concluir que cualquier fuerza que actúe como fuerza centrípeta debe cumplir: $F_n = m \cdot \frac{v^2}{R}$.
-
-**Tarea Final:**
-Redactar una memoria de investigación titulada *Fuerza ¿centrí-qué?* incorporando los resultados de actividades experimentales (como el sistema de tapón de goma girando con una pesa colgando) y analizando procesos naturales y sistemas tecnológicos (planetas, lavadoras, montañas rusas) donde actúa esta fuerza.
-
-![Montaje del tapón de goma que gira con una pesa colgando](imagenes/tema05/tapon_centripeta.png){ style="display: block; margin: 0 auto; width: 40%; height: auto;" }
-
-![Sistema solar](imagenes/tema05/sistema_solar.png){ style="display: inline-block; vertical-align: middle; width: 29%; height: auto;" }
-![Tambor de una lavadora](imagenes/tema05/lavadora.png){ style="display: inline-block; vertical-align: middle; width: 29%; height: auto;" }
-![Rizo de una montaña rusa](imagenes/tema05/montana_rusa.png){ style="display: inline-block; vertical-align: middle; width: 37%; height: auto;" }
-{: style="text-align: center;" }
-
-
-
-### **Actividades de repaso rápido** {: .caja-subtitulo #no-toc}
-
-<table>
- <tr>
- <td>1. Dados los vectores $\vec{a}=(-1,2)$, $\vec{b}=(1,-3)$, $\vec{c}=(0,2)$, calcula $\vec{a}+\vec{b}+\vec{c}$.</td>
- <td>2. Un objeto se mueve según $y=2,5+x-x^2$. Dibuja la gráfica de la trayectoria.</td>
- </tr>
- <tr>
- <td>3. Deduce la ecuación del MRU a partir de la definición de velocidad media.</td>
- <td>4. ¿Cuánto tardaría nuestra nave más rápida (15.000 km/h) en llegar a Alfa Centauri A (4,3 años luz)?</td>
- </tr>
- <tr>
- <td>5. Un ciclista sale de Madrid a Toledo a 36 km/h. Veinte minutos después sale otro desde Toledo a 15 m/s. ¿Dónde se cruzan?</td>
- <td>6. ¿Cuál es la distancia mínima de seguridad a 100 km/h si se necesitan 3 s para detenerse?</td>
- </tr>
-</table>
