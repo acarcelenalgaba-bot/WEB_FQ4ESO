@@ -223,11 +223,28 @@ La **ecuación de velocidad** del MRUA se obtiene de la ecuación de la acelerac
 
 $$ \ce{a = \dfrac{\ce{\Delta v}}{\ce{\Delta t}} = \dfrac{\ce{\textrm{v} - v_0}}{\ce{t - t_0}} } $$
 
-$$ \ce{\textrm{v} - v_0 = a  * (t - t_0) \quad \rightarrow \quad \textrm{v} = v_0 + a  * (t - t_0)} $$
+$$ \ce{\textrm{v} - v_0 = a  * (t - t_0) \quad \rightarrow \quad \boxed{\ce{\textrm{v} = v_0 + a  * (t - t_0)}}} $$
 
-La **ecuación de la posición** del MRUA se obtiene de la definición de la velocidad media:
+La **ecuación de la posición** del MRUA se obtiene de las dos maneras de definir la velocidad media:
 
-$$\ce{x = x_0 + v_0\cdot(t - t_0) + \dfrac{1}{2}\cdot a\cdot(t - t_0)^2}$$
+$$
+\left.
+\begin{array}{l}
+\ce{v_{media} = \dfrac {\ce{\textrm{v} + v_0}}{\ce{2}}} \\
+\ce{v_{media} = \dfrac {\ce{\Delta x}}{\ce{\Delta t}}}
+\end{array}
+\right\} \quad \ce{\dfrac {\ce{\textrm{v} + v_0}}{\ce{2}} = \dfrac {\ce{x - x_0}}{\ce{t - t_0}} }
+$$
+
+Sustituyendo la velocidad $\textrm{v}$ por la ecuacion de la velocidad anterior: 
+
+$$\ce{\dfrac {\ce{v_0 + a  * (t - t_0) + v_0}}{\ce{2}} = \dfrac {\ce{x - x_0}}{\ce{t - t_0}} }$$
+
+Reordenando llegamos a:
+
+$$\ce{ 2 * v_0 (t - t_0 ) + a  * (t - t_0)^2 = 2 * (x - x_0) }$$
+
+$$\boxed{\ce{x = x_0 + v_0\cdot(t - t_0) + \dfrac{1}{2}\cdot a\cdot(t - t_0)^2}}$$
 
 Si ponemos el tiempo en marcha cuando se inicia el MRUA ($\ce{t_0 = 0}$) se simplifican las ecuaciones como:
 
@@ -273,7 +290,13 @@ Si ponemos el tiempo en marcha cuando se inicia el MRUA ($\ce{t_0 = 0}$) se simp
 ![Gráfica aceleración-tiempo del MRUA](imagenes/tema05/mrua_at.png){ style="display: inline-block; vertical-align: middle; width: 31%; height: auto;" }
 {: style="text-align: center;" }
 
-### **4.3. Caída libre y lanzamiento vertical:** {: .caja-subtitulo #no-toc}
+La función que corresponde a la ecuación de **posición** en el MRUA depende de $\ce{t^2}$, luego es una parábola. $\ce{\quad x = x_0 + v_0 * t + \dfrac {1}{2} * a * t^2}$ 
+
+La función que corresponde a la ecuación de **velocidad** en el MRUA depende de t, por lo tanto es una recta. $\ce{\quad \textrm{v} = v_0 + a * t}$ 
+
+La función que corresponde a la ecuación de **aceleración** en el MRUA no depende del tiempo, luego es una horizontal. $\ce{\quad a = constante}$ 
+
+### **4.3. Caída libre y lanzamiento vertical** {: .caja-subtitulo #no-toc}
 
 Es un caso particular de MRUA en el eje $\ce{Y}$ debido a la aceleración de la gravedad ($\ce{g \approx 9,8 \ m \cdot s^{-2}}$).
 
@@ -295,7 +318,7 @@ Tomando **velocidad positiva** cuando **sube** y **velocidad negativa** cuando *
         border-radius: 6px; 
         box-shadow: 0 5px 15px rgba(0, 86, 179, 0.15);
     ">
-         $$\ce{h = h_0 + v_o * t - \dfrac {1}{2} * g * t^2}$$
+         $$\ce{h = h_0 + v_0 * t - \dfrac {1}{2} * g * t^2}$$
     </div>
 
     <!-- Segunda caja: Velocidad -->
@@ -349,24 +372,38 @@ Si la **velocidad inicial** es **nula**, tenemos la **caída libre**. Las expres
 
 ### **4.4. Movimiento circular uniforme (MCU)** {: .caja-subtitulo #no-toc}
 
-El MCU es un movimiento curvilíneo cuya trayectoria es una circunferencia y el módulo de su velocidad es constante. Implica que $\ce{a_t = 0}$ y $\ce{a_n = cte}$.
-
-![Velocidad y aceleración normal en el MCU](imagenes/tema05/mcu.png){ style="display: block; margin: 0 auto; width: 35%; height: auto;" }
+El **movimiento circular uniforme (MCU)** es un movimiento curvilíneo cuya trayectoria es una circunferencia y el módulo de su velocidad es constante. Esto implica que la aceleración tangencial es cero ($\ce{a_t = 0}$) y el módulo de la aceleración normal es constante ($\ce{a_n = cte}$).
 
 **Magnitudes angulares:**
 
-* **Ángulo ($\theta$):** Se mide en radianes. $\theta = \frac{s}{R}$
-* **Velocidad angular ($\omega$):** $\omega = \frac{\Delta\theta}{\Delta t}$ (rad/s)
-* **Periodo ($T$):** Tiempo que tarda en dar una vuelta completa.
-* **Frecuencia ($f$):** Vueltas por segundo. $f = \frac{1}{T}$ (Hz)
+Como se observa en la gráfica de la trayectoria del movimiento circular, aunque el movimiento tiene dos dimensiones, podemos transformarlo en un movimiento en una sola dimensión si consideramos el **ángulo** que forma el vector posición con uno de los ejes ($\ce{\theta}$, ya que el módulo del vector posición no varía. En el SI el **ángulo** se mide en **radianes**. 
+
+Se define radián como el ángulo cuyo arco tiene la misma longitud que el radio.
+
+* **Ángulo ($\theta$):** 
+  Dividiendo el espacio recorrido por el radio de la curvatura, tenemos el ángulo recorrido que se mide en radianes:
+
+$$\ce{\quad \theta \ = \dfrac{\ce{s}}{\ce{R}}}$$
+
+* **Velocidad angular ($\omega$):** $\ce{\quad \omega \ = \dfrac{\ce{\Delta\theta}}{\ce{\Delta t}} \quad }$ (rad/s)
+
+$$\ce{\omega \ = \dfrac {\ce{\textrm{v}}}{\ce{R}}}$$
+  
+El **movimiento circular** es un movimiento periódico, es decir, cada cierto tiempo, el móvil pasa por la misma posición.
+
+* **Periodo ($\ce{T}$):** Tiempo que tarda en dar una vuelta completa.
+  
+* **Frecuencia ($f$):** Vueltas que da el móvil en un segundo. $f \ce{= \dfrac{\ce{1}}{\ce{T}} }$. Su unidad es el $\ce{s^{-1}}$ o hercio (Hz).
+
+![Velocidad y aceleración normal en el MCU](imagenes/tema05/mcu.png){ style="display: block; margin: 0 auto; width: 25%; height: auto;" }
 
 **Relación magnitudes lineales-angulares:**
 
-$$ v = \omega \cdot R $$
+$$ \ce{\textrm{v} = \omega \cdot R }$$
 
-**Ecuación de posición angular:**
+**Ecuación del movimiento circular uniforme**
 
-$$ \theta = \theta_0 + \omega\cdot(t - t_0) $$
+$$ \ce{\theta \ = \theta_0 + \omega \cdot (t - t_0) }$$
 
 ## **5. Las fuerzas y sus efectos sobre el movimiento**
 
