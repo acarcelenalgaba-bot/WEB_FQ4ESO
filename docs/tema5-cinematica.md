@@ -475,6 +475,46 @@ La **fuerza resultante** ($\vec{F}_R$) es la suma vectorial de todas las fuerzas
 
 ![Fuerzas sobre una caja arrastrada con una cuerda](imagenes/tema05/composicion_fuerzas.png){ style="display: block; margin: 0 auto; width: 65%; height: auto;" }
 
+<div style="background-color: #fed8e8; padding: 12px 16px; border-radius: 4px; color: #000000; width: fit-content;">
+<strong>Ejemplo resuelto</strong>
+</div>
+
+Para llevar una barca corriente arriba nos ayudamos de dos camiones tal como aparece en la figura. Si cada camión ejerce una fuerza de 200 N sobre la barca y el río opone sobre la barca una fuerza de 150 N, ¿qué fuerza resultante actúa sobre la barca? 
+
+![...](imagenes/tema05/barca_arrastrada_por_dos_camiones.png){ style="display: block; margin: 0 auto; width: 30%; height: auto;" }
+
+**Solución** 
+
+Primero elegimos los ejes de nuestro sistema de referencia y descomponemos las fuerzas en función de dichos ejes: 
+
+![...](imagenes/tema05/diagrama_descomposicion_fuerzas.png){ style="display: block; margin: 0 auto; width: 30%; height: auto;" }
+
+<div style="display: flex; justify-content: space-between; gap: 30px;">
+  <div style="flex: 1;">
+    <strong>Eje X:</strong><br><br>
+    $\ce{F_{1X} = F_1 \cdot cos \ (45^\circ) = 200 \cdot \cos \ (45^\circ) = 141,42 \ N}$<br><br>
+    $\ce{F_{2X} = F_2 \cdot cos \ (-45^\circ) = 200 \cdot \cos \ (-45^\circ) = 141,42 \ N}$<br><br>
+    $\ce{F_3 = - 150 N}$
+  </div>
+  <div style="flex: 1;">
+    <strong>Eje Y:</strong><br><br>
+    $\ce{F_{1Y} = F_1 \cdot sen \ (45^\circ) = 200 \cdot sen \ (45^\circ) = 141,42 \ N}$<br><br>
+    $\ce{F_{2Y} = F_2 \cdot sen \ (-45^\circ) = 200 \cdot sen \ (-45^\circ) = -141,42 \ N}$
+  </div>
+</div>
+
+Sumamos las fuerzas por ejes: 
+
+$\ce{\quad F_{RX} = 141,42 + 141,42 - 150 = 132,84 N }$
+
+$\ce{\quad F_{RY} = 141,42 - 141,42 = 0 N }$
+
+Por tanto: 
+
+$\ce{\quad F_R = (132,84; 0) N}$ 
+
+
+
 ### **5.3. Las leyes de Newton** {: .caja-subtitulo #no-toc}
 
 Las **leyes de la dinámica** fueron compiladas y organizadas por el físico y matemático inglés **Isaac Newton** a finales del siglo XVII. Por eso son conocidas como leyes de Newton. 
@@ -629,23 +669,54 @@ $\ce{d = 2 * x = 2 * \left(\dfrac {1}{2} * a * t^2\right) = a * t^2 = 1,96 * 5^2
 
 Un cuerpo de 7 kg pende mediante una polea de otro cuerpo de 4 kg que se encuentra apoyado en un plano inclinado 30°. Sabiendo que $\ce{\mu \ = 0,15}$, determina la aceleración del conjunto y la tensión de la cuerda. 
 
-![Diagrama de fuerzas en un plano inclinado](imagenes/tema05/plano_inclinado_30_con_polea.png){ style="display: inline-block; vertical-align: middle; width: 30%; height: auto;" }
+![Diagrama de fuerzas en un plano inclinado](imagenes/tema05/plano_inclinado_30_con_polea_inicial.png){ style="display: inline-block; vertical-align: middle; width: 30%; height: auto;" }
 {: style="text-align: center;" }
 
 **Solución** 
 
-1. Fuerzas sobre $\ce{m_1}$: el **peso** ($\ce{P_1}$), la **normal** ($\ce{N_1}$), la **fuerza de rozamiento** ($\ce{F_1}$), la **tensión** ($\ce{T_1}$)que ejerce la cuerda sobre $\ce{m_1}$. <br>
-   Fuerzas sobre $\ce{m_2}$: el **peso** ($\ce{P_2}$), la **tensión** ($\ce{T_2}$)que ejerce la cuerda sobre $\ce{m_2}$.
+1. Fuerzas sobre $\ce{m_1}$: el **peso** ($\ce{P_1}$), la **normal** ($\ce{N_1}$), la **fuerza de rozamiento** ($\ce{F_1}$), la **tensión** ($\ce{T_1}$) que ejerce la cuerda sobre $\ce{m_1}$. <br>
+   Fuerzas sobre $\ce{m_2}$: el **peso** ($\ce{P_2}$), la **tensión** ($\ce{T_2}$) que ejerce la cuerda sobre $\ce{m_2}$.
 
-2. Dibujamos el sistema de fuerzas y los ejes para cada cuerpo (elegimos como sentido positivo el del movimiento, hacia arriba de la rampa).
-
-![Diagrama de fuerzas en un plano inclinado](imagenes/tema05/plano_inclinado_30_con_polea.png){ style="display: inline-block; vertical-align: middle; width: 30%; height: auto;" }
+2. Dibujamos el sistema de fuerzas y los ejes para cada cuerpo (elegimos como sentido positivo el del movimiento, hacia arriba de la rampa). $\quad$ ![Diagrama de fuerzas en un plano inclinado](imagenes/tema05/plano_inclinado_30_con_polea.png){ style="display: inline-block; vertical-align: middle; width: 30%; height: auto;" }
 {: style="text-align: center;" }
 
 3. Aplicamos la segunda ley de Newton a cada cuerpo $\ce{m_1}$, $\ce{m_2}$, y en cada uno de los ejes.
 
+$$
+\begin{aligned}
+\ce{m_1} &: \left\{
+\begin{aligned}
+  \ce{\sum F_y &= N_1 - P_y \quad \rightarrow \quad N_1 = P_y = m_1 \cdot g \cdot \cos(30^{\circ})} \\
+  \\
+  \ce{\sum F_x &= T_1 - F_r - P_x \quad \rightarrow \quad T_1 - \mu \cdot N_1 - m_1 \cdot g \cdot \operatorname{sen}(30^{\circ}) = m_1 \cdot a_x}
+\end{aligned}
+\right.
+\\[1.5em]
+\ce{m_2} &: \left\{
+\begin{aligned}
+  \ce{Eje  x: \quad \sum F_x &= P_2 - T_2 = m_2 * a_x}
+\end{aligned}
+\right.
+\end{aligned}
+$$
 
 Como el hilo es inextensible y sin masa, la aceleración será la misma para las dos masas y por la tercera ley de la dinámica: $\ce{T_1 = T_2 = T}$
+
+$$
+\begin{aligned}
+\ce{m_1} &: \left\{
+\begin{aligned}
+  \ce{ & \quad T - \mu * m_1 * g * cos \ (30^{\circ}) - m_1 * g * sen \ (30^{\circ}) = m_1 * a}
+\end{aligned}
+\right.
+\\[1.5em]
+\ce{m_2} &: \left\{
+\begin{aligned}
+  \ce{ & \quad m_2 * g - T = m_2 * a}
+\end{aligned}
+\right.
+\end{aligned}
+$$
 
 Sumando las dos expresiones: 
 
@@ -654,5 +725,72 @@ $$\ce{m_2 * g - \mu * m_1 * g * cos 30° - m_1 * g * sen 30° = (m_1 + m_2) * a}
 $$\ce{a = \dfrac {\ce{m_2 * g - \mu * m_1 * g * cos 30° - m_1 * g * sen 30°}}{\ce{m_1 + m_2}} = 4 m*s^{-2}}$$
 
 $$\ce{T = m_2 * (g - a) = 7 * (9,8 - 4) = 40,6 N }$$
+
+<div style="background-color: #fed8e8; padding: 12px 16px; border-radius: 4px; color: #000000; width: fit-content;">
+<strong>Ejemplo resuelto 4</strong>
+</div>
+
+Dejamos caer libremente un objeto de 20 kg de masa sobre un plano inclinado 35° sobre la horizontal y recorre 25 m antes de llegar a un plano horizontal. Si el coeficiente de rozamiento entre el suelo y el objeto es $\ce{\mu \ = 0,3}$ en los dos planos, ¿cuántos metros recorrerá sobre la superficie horizontal antes de detenerse? 
+
+![Diagrama de fuerzas en un plano inclinado](imagenes/tema05/plano_inclinado_35_fuerzas_inicial.png){ style="display: inline-block; vertical-align: middle; width: 30%; height: auto;" }
+{: style="text-align: center;" }
+
+**Solución** 
+
+Dividiremos el movimiento en dos tramos, primero el plano inclinado y después la superficie horizontal. 
+
+**En el plano inclinado** 
+
+Debemos determinar la velocidad con la que acaba el plano inclinado. Para ello: 
+
+$$\ce{\sum F \quad \xrightarrow{\ce{Din{á}mica}} \quad a \quad \xrightarrow{\ce{Cinem{á}tica}} \quad \textrm{v}  }$$
+
+1. Sobre el cuerpo actúan el **peso**, P, la **normal**, N, y la **fuerza de rozamiento**, $\ce{F_R}$
+
+2. Dibujamos el diagrama de fuerzas y elegimos el sistema de referencia. 
+
+![Diagrama de fuerzas en un plano inclinado](imagenes/tema05/plano_inclinado_35_fuerzas.png){ style="display: inline-block; vertical-align: middle; width: 30%; height: auto;" }
+{: style="text-align: center;" }
+
+**Dinámica**. Calculamos la aceleración que experimenta, aplicando la segunda ley de Newton a cada eje.
+
+$$
+\left.
+\begin{aligned}
+\text{Eje } y \quad & \ce{\sum F_y = N - P_y = m * a_y} \\
+\\
+\text{Eje } x \quad & \ce{\sum F_x = P_x - F_r = m * a_x}
+\end{aligned}
+\right\}
+\quad
+\begin{aligned}
+& \ce{\hspace{0.5cm} N - P_y = 0 \quad ; \quad N = P_y = m * g * cos \ (35^{\circ}) }  \\
+\\
+& \ce{\hspace{0.5cm} P_x - F_R = m * a \quad ; \quad m * g * sen \ (35^{\circ}) - \mu * m * g * \cos \ (35^{\circ}) = m * a} 
+\end{aligned}
+$$ 
+
+Simplificamos las masas, agrupamos y resolvemos.
+
+$$\ce{a = g * (sen \ 35 - \mu * cos 35) = 9,8 * (sen \ 35 - 0,3 * cos \ 35) = 3,21 \ m*s^{-2} }$$
+
+**Cinemática**. Con la aceleración podemos utilizar las ecuaciones de movimiento. 
+
+$$\ce{x = x_0 + v_0 * t + \dfrac {1}{2} * a * t^2 \quad ; \quad  25 = \dfrac {1}{2} * 3,21 * t^2 \quad ; \quad t = \sqrt {\ce{\dfrac {\ce{2 * 25}}{\ce{3,21}}} } = 3,95 \ s }$$
+ 
+El tiempo en llegar al final del pleno inclinado. 
+
+$$ \ce{\textrm{v} = v_0 + a * t \quad ; \quad \textrm{v} = 0 + 3,21 * 3,95 = 12,67 \ m*s^{-1}  } $$
+
+Velocidad con la que llega al plano horizontal. 
+
+**En el plano horizontal**   
+
+Repetimos los puntos 1,2 y 3 en la superficie horizontal. 
+
+**Dinámica**
+
+Calculamos la aceleración que experimenta. Eje y: E = N —P= m•c2 N_ p ; p e Ejov.1,F„ =—F,= m•a„ 
+
 
 
