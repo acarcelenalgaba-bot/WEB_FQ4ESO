@@ -786,11 +786,42 @@ Velocidad con la que llega al plano horizontal.
 
 **En el plano horizontal**   
 
-Repetimos los puntos 1,2 y 3 en la superficie horizontal. 
+Repetimos los puntos anteriores en la superficie horizontal. 
+
+![Diagrama de fuerzas en un plano inclinado](imagenes/tema05/plano_horizontal_fuerzas.png){ style="display: inline-block; vertical-align: middle; width: 30%; height: auto;" }
+{: style="text-align: center;" }
 
 **Dinámica**
 
-Calculamos la aceleración que experimenta. Eje y: E = N —P= m•c2 N_ p ; p e Ejov.1,F„ =—F,= m•a„ 
+Calculamos la aceleración que experimenta.
+
+$$
+\left.
+\begin{aligned}
+\text{Eje } y \quad & \ce{\sum F_y = N - P = m * a_y} \\
+\\
+\text{Eje } x \quad & \ce{\sum F_x = - F_r = m * a_x}
+\end{aligned}
+\right\}
+\quad
+\begin{aligned}
+& \ce{\hspace{0.5cm} N - P = 0 \quad ; \quad N = P = m * g }  \\
+\\
+& \ce{\hspace{0.5cm} - F_R = m * a \quad ; \quad - \mu * m * g = m * a} 
+\end{aligned}
+$$ 
+
+$$\ce{a = - \mu * g = - 0,3 * 9,8 = - 2,94 \ m*s^{-2} }$$ < 0 implica que frena
+
+**Cinemática**
+
+Datos conocidos: $\quad \ce{x_0 = 0 m; \quad \textrm{v} = 0 \ m*s^{-1}; \quad v_0 = 12,67 \ m*s^{-1}; \quad a = - 2,94 \ m*s^{-2} }$
+
+
+$$ \ce{\textrm{v} = v_0 + a * t \quad ; \quad 0 = 12,67 - 2,94 * t \quad ; \quad t = \dfrac {\ce{12,67}}{\ce{2,94} = 4,31 \ s}  } $$
+
+$$\ce{x = x_0 + v_0 * t + \dfrac {1}{2} * a * t^2 \quad ; \quad  x = 0 + 12,67 * 4,31 - \dfrac {1}{2} * 2,94 * 4,31^2 = 27,30 \ m }$$
+ 
 
 
 
