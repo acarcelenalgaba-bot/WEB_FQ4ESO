@@ -518,12 +518,141 @@ Hasta aquel momento se asociaba el movimiento a la presencia de fuerzas. El movi
 ![Fuerza centrípeta en el lanzamiento de martillo](imagenes/tema05/centripeta.png){ style="display: inline-block; vertical-align: middle; width: 25%; height: auto;" }
 {: style="text-align: center;" }
 
-**¿Cómo afrontar un problema de dinámica?**
+### **¿Cómo afrontar un problema de dinámica?** {: .caja-subtitulo2 #no-toc}
 
-1. Identifica y dibuja las fuerzas (diagrama de cuerpo libre).
-2. Elige los ejes cartesianos (uno coincidiendo con el movimiento).
-3. Aplica la segunda ley de Newton ($\sum F = m\cdot a$) a cada componente.
+Cuando nos enfrentamos a un problema de dinámica, es útil seguir estos pasos:
 
-![Diagrama de fuerzas en un plano horizontal](imagenes/tema05/fuerzas_plano_horizontal.png){ style="display: inline-block; vertical-align: middle; width: 40%; height: auto;" }
-![Diagrama de fuerzas en un plano inclinado](imagenes/tema05/fuerzas_plano_inclinado.png){ style="display: inline-block; vertical-align: middle; width: 42%; height: auto;" }
+<div style="background-color: #e6f7ff; padding: 12px 16px; border-radius: 4px; color: #000000;">
+1. Identifica y dibuja las fuerzas que actúan sobre el sistema que estás estudiando (diagrama de cuerpo libre). <br><br>
+   
+2. Elige los ejes cartesianos adecuados para cada cuerpo (mejor si uno de ellos coincide con la dirección del movimiento). <br><br>
+   
+3. Aplica la segunda ley de Newton ($\ce{\sum F = m\cdot a}$) a cada componente cartesiana.
+<br>
+
+</div>
+
+<br>
+
+<div style="background-color: #fed8e8; padding: 12px 16px; border-radius: 4px; color: #000000; width: fit-content;">
+<strong>Ejemplo resuelto 1</strong>
+</div>
+
+Una chica está empujando una caja de 50 kg por una superficie horizontal. Sabiendo que el coeficiente de rozamiento entre la caja y el suelo es de $\ce{\mu \ = 0,3}$, ¿qué fuerza debe hacer para mantener la velocidad constante? 
+
+![Diagrama de fuerzas en un plano horizontal](imagenes/tema05/fuerzas_plano_horizontal_inicial.png){ style="display: inline-block; vertical-align: middle; width: 30%; height: auto;" }
+
+**Solución** 
+
+1. Las fuerzas que actúan sobre la caja son el **peso** ($\ce{P}$), la **normal** ($\ce{N}$), la **fuerza** que ejerce la chica ($\ce{F}$) y la **fuerza del rozamiento** ($\ce{F_r}$).
+
+2. Dibujamos el diagrama de fuerzas y elegimos el sistema de ejes más conveniente.
+   $\quad$ ![Diagrama de fuerzas en un plano horizontal](imagenes/tema05/fuerzas_plano_horizontal.png){ style="display: inline-block; vertical-align: middle; width: 30%; height: auto;" }
+
+3. Aplicamos la segunda ley de Newton a cada eje y considerando que la caja se queda al nivel del plano (ni asciende ni se hunde) y su velocidad es constante.
+
+$$
+\left.
+\begin{aligned}
+\text{Eje } y \quad & \ce{\sum F_y = N - P = m * a_y} \\
+\\
+\text{Eje } x \quad & \ce{\sum F_x = F - F_r = m * a_x}
+\end{aligned}
+\right\}
+\quad
+\begin{aligned}
+& \ce{\hspace{2cm} N - P = 0 \quad ; \quad N = P = m * g }  \\
+\\
+& \ce{\hspace{2cm}F - \mu * N = 0 \quad ; \quad F - \mu * m * g = 0} 
+\end{aligned}
+$$ 
+
+Por tanto, la fuerza que debe hacer la chica será: $\ce{F = \mu * m * g = 0,3 * 50 * 9,8 = 147 N}$ 
+
+<div style="background-color: #fed8e8; padding: 12px 16px; border-radius: 4px; color: #000000; width: fit-content;">
+<strong>Ejemplo resuelto 2</strong>
+</div>
+
+Dos objetos cuelgan de los extremos de una cuerda que pasa por una polea. Si las masas de estos objetos son 4 y 6 kg e inicialmente están al mismo nivel, ¿qué distancia los separará después de 5 s? 
+
+![Diagrama de fuerzas en un plano horizontal](imagenes/tema05/polea_dos_masas_inicial.png){ style="display: inline-block; vertical-align: middle; width: 30%; height: auto;" }
+
+**Solución**
+
+1. En este caso sobre cada cuerpo solo actúan el **peso** y la **tensión**. 
+
+2. Dibujamos el diagrama de fuerzas y elegimos un único eje, que coincide con la cuerda.
+   $\quad$ ![Diagrama de fuerzas en un plano horizontal](imagenes/tema05/polea_dos_masas.png){ style="display: inline-block; vertical-align: middle; width: 30%; height: auto;" }
+
+3. Planteamos las ecuaciones de Newton para cada cuerpo.
+ 
+$$
+\left.
+\begin{aligned}
+\ce{Para m_1:} \quad & \ce{T_1 - P_1 = m_1 * a_1} \\
+\\
+\ce{Para m_2:} \quad & \ce{P_2 - T_2 = m_2 * a_2}
+\end{aligned}
+\right\}
+$$ 
+
+Como la cuerda es inextensible se cumple que $\ce{\quad a_1 = a_2 = a; \quad T_1 = T_2 = T}$
+
+$$
+\begin{array}{ll}
+\left.
+\begin{aligned}
+ & \ce{T - P_1 = m_1 * a} \\
+ & \ce{P_2 - T = m_2 * a}
+\end{aligned}
+\right\} & \left.
+\begin{aligned}
+ & \ce{\quad T - m_1 * g = m_1 * a} \\
+ & \ce{\quad m_2 * g  - T = m_2 * a}
+\end{aligned}
+\right\}
+\\
+\hline
+& \ce{(m_2 - m_1 ) * g = (m_1  + m_2) * a}
+\end{array}
+$$ 
+
+$\ce{a = \dfrac {\ce{(m_2 - m_1) * g}}{\ce{m_1 + m_2}} = \dfrac {\ce{(6 - 4)*9,8}}{\ce{6 + 4}} = 1,96 \; m*s^{-2} }$
+
+Los cuerpos tienen un MRUA ($\ce{x_0 = 0 m}$ y $\ce{v_0 = 0 m*s^{-1}}$ y en 5 s cada uno recorre la misma distancia x. Por tanto, la distancia que los separa será $\ce{2*x}$, y por tanto:
+
+$\ce{d = 2 * x = 2 * \left(\dfrac {1}{2} * a * t^2\right) = a * t^2 = 1,96 * 5^2 = 49 m}$
+
+<div style="background-color: #fed8e8; padding: 12px 16px; border-radius: 4px; color: #000000; width: fit-content;">
+<strong>Ejemplo resuelto 3</strong>
+</div>
+
+Un cuerpo de 7 kg pende mediante una polea de otro cuerpo de 4 kg que se encuentra apoyado en un plano inclinado 30°. Sabiendo que $\ce{\mu \ = 0,15}$, determina la aceleración del conjunto y la tensión de la cuerda. 
+
+![Diagrama de fuerzas en un plano inclinado](imagenes/tema05/plano_inclinado_30_con_polea.png){ style="display: inline-block; vertical-align: middle; width: 30%; height: auto;" }
 {: style="text-align: center;" }
+
+**Solución** 
+
+1. Fuerzas sobre $\ce{m_1}$: el **peso** ($\ce{P_1}$), la **normal** ($\ce{N_1}$), la **fuerza de rozamiento** ($\ce{F_1}$), la **tensión** ($\ce{T_1}$)que ejerce la cuerda sobre $\ce{m_1}$. <br>
+   Fuerzas sobre $\ce{m_2}$: el **peso** ($\ce{P_2}$), la **tensión** ($\ce{T_2}$)que ejerce la cuerda sobre $\ce{m_2}$.
+
+2. Dibujamos el sistema de fuerzas y los ejes para cada cuerpo (elegimos como sentido positivo el del movimiento, hacia arriba de la rampa).
+
+![Diagrama de fuerzas en un plano inclinado](imagenes/tema05/plano_inclinado_30_con_polea.png){ style="display: inline-block; vertical-align: middle; width: 30%; height: auto;" }
+{: style="text-align: center;" }
+
+3. Aplicamos la segunda ley de Newton a cada cuerpo $\ce{m_1}$, $\ce{m_2}$, y en cada uno de los ejes.
+
+
+Como el hilo es inextensible y sin masa, la aceleración será la misma para las dos masas y por la tercera ley de la dinámica: $\ce{T_1 = T_2 = T}$
+
+Sumando las dos expresiones: 
+
+$$\ce{m_2 * g - \mu * m_1 * g * cos 30° - m_1 * g * sen 30° = (m_1 + m_2) * a}$$
+
+$$\ce{a = \dfrac {\ce{m_2 * g - \mu * m_1 * g * cos 30° - m_1 * g * sen 30°}}{\ce{m_1 + m_2}} = 4 m*s^{-2}}$$
+
+$$\ce{T = m_2 * (g - a) = 7 * (9,8 - 4) = 40,6 N }$$
+
+
