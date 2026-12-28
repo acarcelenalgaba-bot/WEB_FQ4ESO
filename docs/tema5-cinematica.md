@@ -12,13 +12,13 @@ Cuando decimos que 1 L de agua tiene una masa de 1 kg, hemos definido perfectame
 Hay magnitudes que quedan perfectamente definidas por su valor numérico y por la unidad empleada. Estas son las <strong>magnitudes escalares</strong>. Por el contrario, existen otras magnitudes que necesitan, además, una dirección, un sentido y un punto de aplicación. Estas son las <strong>magnitudes vectoriales</strong>, y se representan mediante <strong>vectores</strong>.
 </div>
 
-### **A. Dimensiones y componentes de un vector** {: .caja-subtitulo #no-toc}
+### **2.1. Dimensiones y componentes de un vector** {: .caja-subtitulo #no-toc}
 
 Cuando trabajamos con vectores, podemos hacerlo en una, dos o tres dimensiones. Las **componentes** de un vector en un sistema de referencia cartesiano son las proyecciones del vector sobre los ejes de coordenadas.
 
-![...](imagenes/tema05/vector.png){ style="display: block; margin: 0 auto; width: 95%; height: auto;" }
+![...](imagenes/tema05/vector.png){ style="display: block; margin: 0 auto; width: 65%; height: auto;" }
 
-### **B. Operaciones con vectores** {: .caja-subtitulo #no-toc}
+### **2.2. Operaciones con vectores** {: .caja-subtitulo #no-toc}
 
 Vamos ahora a recordar cómo se realizan algunas operaciones con vectores.
 
@@ -443,7 +443,7 @@ Los **efectos** que pueden producir las fuerzas en los cuerpos son de dos tipos:
 * Producen cambios en el **movimiento**. 
 * Producen deformaciones en los **cuerpos**.
 
-La **fuerza** es una magnitud vectorial cuya unidad en el SI es el **newton (N)**: $1\,\text{N} = 1\,\text{kg}\cdot\text{m}\cdot\text{s}^{-2}$.
+La **fuerza** es una magnitud vectorial cuya unidad en el SI es el **newton (N)**: $\ce{\quad 1 \ N = 1  \ kg \cdot m \cdot s^{-2}}$.
 
 ### **5.1. Fuerza elástica: ley de Hooke** {: .caja-subtitulo #no-toc}
 
@@ -511,9 +511,7 @@ $\ce{\quad F_{RY} = 141,42 - 141,42 = 0 N }$
 
 Por tanto: 
 
-$\ce{\quad F_R = (132,84; 0) N}$ 
-
-
+$\ce{\quad F_R = (132,84; 0) N}$
 
 ### **5.3. Las leyes de Newton** {: .caja-subtitulo #no-toc}
 
@@ -521,42 +519,88 @@ Las **leyes de la dinámica** fueron compiladas y organizadas por el físico y m
 
 Hasta aquel momento se asociaba el movimiento a la presencia de fuerzas. El movimiento existía porque había una fuerza que lo mantenía. Si empujo un carro, este se mueve; si dejo de empujarlo, se detiene. 
 
-1. **Primera ley (Inercia):** Si sobre un cuerpo no actúa ninguna fuerza o la resultante es cero, el cuerpo se mantendrá en reposo o seguirá con movimiento rectilíneo uniforme, MRU ($\vec{v} = \text{cte}$).
+1. **Primera ley (Inercia):** Si sobre un cuerpo no actúa **ninguna fuerza** o la **fuerza resultante** es **cero**, el cuerpo se mantendrá en **reposo** o seguirá con **movimiento rectilíneo uniforme**, MRU ($\ce{\vec{v} = cte}$). <br>
+    Como no actúa ninguna fuerza, y el cohete está parado, seguirá parado. <br> 
    
-2. **Segunda ley (Principio fundamental):** La existencia de una fuerza resultante distinta de cero produce una aceleración directamente proporcional a la fuerza:
+    ![Primera ley de Newton: cohete sin fuerza resultante](imagenes/tema05/newton1.png){ style="display: block; vertical-align: middle; width: 31%; height: auto;" }
 
-<div class="arithmatex-box" style="
+2. **Segunda ley (Principio fundamental):** La existencia de una fuerza resultante distinta de cero produce una aceleración directamente proporcional a la fuerza: <br> <div class="arithmatex-box" style="
     width: fit-content;
     margin: 20px auto;
     background-color: #f0f7ff; 
     border: 1px solid #0056b3;
     padding: 0px 10px; 
     border-radius: 6px; 
-    box-shadow: 0 5px 15px rgba(0, 86, 179, 0.15);
-">
-    $$ \ce{\vec{F}_R = m \cdot \vec{a}} $$
-</div>
+    box-shadow: 0 5px 15px rgba(0, 86, 179, 0.15); "> $$ \ce{\vec{F}_R = m \cdot \vec{a}} $$ </div> <br> Cuando se encienden los motores, estos ejercen una fuerza y el cohete empieza a moverse con una aceleración $\ce{\vec{a}}$. <br>
+    <br>
+    ![Segunda ley de Newton: cohete que acelera](imagenes/tema05/newton2.png){ style="display: block; vertical-align: middle; width: 40%; height: auto;" }
 
 3. **Tercera ley (Acción y reacción):** En las interacciones entre dos cuerpos, a toda fuerza "acción" se opone otra igual en módulo y dirección, pero de sentido contrario, "reacción". Actúan sobre cuerpos diferentes, por lo que no se anulan.
 
-![Primera ley de Newton: cohete sin fuerza resultante](imagenes/tema05/newton1.png){ style="display: inline-block; vertical-align: middle; width: 31%; height: auto;" }
-![Segunda ley de Newton: cohete que acelera](imagenes/tema05/newton2.png){ style="display: inline-block; vertical-align: middle; width: 18%; height: auto;" }
-![Tercera ley de Newton: acción y reacción entre cohete y gases](imagenes/tema05/newton3.png){ style="display: inline-block; vertical-align: middle; width: 44%; height: auto;" }
-{: style="text-align: center;" }
+![Tercera ley de Newton: acción y reacción entre cohete y gases](imagenes/tema05/newton3.png){ style="display: block; vertical-align: middle; width: 35%; height: auto;" }
+{: style="text-align: center;" } 
+
+<br> **Acción**: Fuerza que ejerce el cohete sobre los gases. <br>
+**Reacción**: Fuerza que ejercen los gases sobre el cohete.
 
 ### **5.4. Fuerzas cotidianas** {: .caja-subtitulo #no-toc}
 
-* **Peso ($P$):** Fuerza con la que la Tierra atrae a los cuerpos. $P = m \cdot g$. Siempre dirigida hacia el centro de la Tierra.
-* **Normal ($N$):** Fuerza perpendicular a la superficie de contacto.
-* **Fuerza de rozamiento ($F_r$):** Se opone al movimiento relativo entre dos superficies. $F_r = \mu \cdot N$.
-* **Tensión ($T$):** Fuerza transmitida por una cuerda o cable.
-* **Fuerza centrípeta ($F_n$):** Encargada de producir cambios en la dirección del movimiento (MCU). $F_n = m \cdot a_n = m \cdot \frac{v^2}{R}$.
+Las fuerzas nos rodean. Forman parte de nuestra vida y de nuestros actos. El **peso**, la **normal**, la **fuerza de rozamiento** o la **fuerza centrípeta** nos permiten andar, correr, saltar... Nada sería lo mismo sin ellas. 
 
-![Peso en un salto de altura](imagenes/tema05/peso.png){ style="display: inline-block; vertical-align: middle; width: 18%; height: auto;" }
-![Fuerza normal sobre un podio](imagenes/tema05/normal.png){ style="display: inline-block; vertical-align: middle; width: 30%; height: auto;" }
-![Fuerza de rozamiento al empujar un podio](imagenes/tema05/rozamiento.png){ style="display: inline-block; vertical-align: middle; width: 20%; height: auto;" }
-![Fuerza centrípeta en el lanzamiento de martillo](imagenes/tema05/centripeta.png){ style="display: inline-block; vertical-align: middle; width: 25%; height: auto;" }
+* **Peso ($\ce{P}$):** Es la fuerza con que la **Tierra** atrae a los cuerpos por el hecho de tener masa. Es por eso por lo que a menudo confundimos los conceptos masa y peso. Para calcular el peso debemos multiplicar la masa por la aceleración de la gravedad, g: <div class="arithmatex-box" style="
+    width: fit-content;
+    margin: 20px auto;
+    background-color: #f0f7ff; 
+    border: 1px solid #0056b3;
+    padding: 0px 10px; 
+    border-radius: 6px; 
+    box-shadow: 0 5px 15px rgba(0, 86, 179, 0.15); "> $$ \ce{P = m * g} $$ </div> 
+  En cuanto a la dirección y el sentido, siempre está dirigido hacia el centro de la Tierra. 
+  
+  ![Fuerza normal sobre un podio](imagenes/tema05/salto_de_altura_fuerza_peso.png){ style="display: block; vertical-align: middle; width: 25%; height: auto;" }
+
+* **Normal ($\ce{N}$):** Es una fuerza que aparece siempre que se ejerce una fuerza sobre una superficie, y es perpendicular a ella. Si la superficie es horizontal, la fuerza normal provocada por el peso será igual a este en intensidad, pero de sentido contrario. Si la superficie no es horizontal, habrá que calcular el valor de la normal en cada caso. 
+
+![Fuerza normal sobre un podio](imagenes/tema05/normal.png){ style="display: block; vertical-align: middle; width: 30%; height: auto;" }
+
+* **Fuerza de rozamiento ($\ce{F_r}$):** Estamos tan acostumbrados a vivir con rozamiento que nos cuesta entender que ejerce una fuerza. La fuerza de rozamiento aparece siempre que hay un movimiento relativo entre dos superficies en contacto y se opone a él, es decir, su sentido se opone al movimiento. <br> <div class="arithmatex-box" style="
+    width: fit-content;
+    margin: 20px auto;
+    background-color: #f0f7ff; 
+    border: 1px solid #0056b3;
+    padding: 0px 10px; 
+    border-radius: 6px; 
+    box-shadow: 0 5px 15px rgba(0, 86, 179, 0.15); "> $$ \ce{F_r = \mu * N }$$ </div> <br> Donde $\ce{\mu}$ es el coeficiente de rozamiento.
+
+![Fuerza de rozamiento de corredores](imagenes/tema05/corredores_fuerza_rozamiento.png){ style="display: block; vertical-align: middle; width: 30%; height: auto;" }
+
+* **Tensión ($\ce{T}$):** Cuando encontramos cuerpos enlazados por una cuerda o cable, aparece una fuerza a la que llamamos **tensión** ($\ce{T}$). Si la cuerda es inextensible y consideramos su masa despreciable, la tensión será la misma en todos los puntos de la cuerda. En el caso de la lanzadora, la tensión será igual a la fuerza centrípeta. 
+
+* **Fuerza centrípeta ($\ce{F_n}$):** La fuerza centrípeta o normal se encarga de producir cambios en la dirección del movimiento. Es perpendicular a la velocidad. En el momento en que la atleta suelte el martillo, esta fuerza desaparecerá y el martillo saldría con movimiento rectilíneo uniforme si no fuese por la fuerza peso. <br> 
+  <div class="arithmatex-box" style="
+    width: fit-content;
+    margin: 20px auto;
+    background-color: #f0f7ff; 
+    border: 1px solid #0056b3;
+    padding: 0px 10px; 
+    border-radius: 6px; 
+    box-shadow: 0 5px 15px rgba(0, 86, 179, 0.15); "> $$ \ce{F_n = m * a_n = m * \dfrac {\ce{v^2}}{\ce{R}} } $$ </div>  
+  ![Fuerza centrípeta en el lanzamiento de martillo](imagenes/tema05/centripeta.png){ style="display: inline-block; vertical-align: middle; width: 25%; height: auto;" }
 {: style="text-align: center;" }
+
+### **Importante** {: .caja-subtitulo2 #no-toc}
+
+Cuando una fuerza, como el peso, no actúa sobre los ejes escogidos, debemos descomponerla en sus componentes P($\ce{P_x}$, $\ce{P_y}$). 
+
+Para ello observamos que el ángulo $\ce{\alpha}$ del plano inclinado aparece relacionando, mediante un triángulo rectángulo, al módulo del vector como hipotenusa y a sus componentes como catetos. 
+
+![Componentes del peso](imagenes/tema05/plano_inclinado_descomposicion_peso.png){ style="display: inline-block; vertical-align: middle; width: 40%; height: auto;" }
+{: style="text-align: center;" }
+
+![Triangulo del peso](imagenes/tema05/triangulo_componentes_peso.png){ style="display: inline-block; vertical-align: middle; width: 25%; height: auto; margin-right: 20px;" } $\begin{aligned} \ce{\quad sen(\alpha)} &= \dfrac{\ce{P_x}}{\ce{P}} \quad \rightarrow \quad \ce{P_x = P \cdot sen(\alpha)} \\ \ce{\quad cos(\alpha)} &= \dfrac{\ce{P_y}}{\ce{P}} \quad \rightarrow \quad \ce{P_y = P \cdot cos(\alpha)} \end{aligned}$
+{: style="text-align: center;" }
+
+Suele utilizarse una regla nemotécnica. «El cateto contiguo es el coseno». 
 
 ### **¿Cómo afrontar un problema de dinámica?** {: .caja-subtitulo2 #no-toc}
 
