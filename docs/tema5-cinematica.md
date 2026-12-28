@@ -818,7 +818,7 @@ $$\ce{a = - \mu * g = - 0,3 * 9,8 = - 2,94 \ m*s^{-2} }$$ < 0 implica que frena
 Datos conocidos: $\quad \ce{x_0 = 0 m; \quad \textrm{v} = 0 \ m*s^{-1}; \quad v_0 = 12,67 \ m*s^{-1}; \quad a = - 2,94 \ m*s^{-2} }$
 
 
-$$ \ce{\textrm{v} = v_0 + a * t \quad ; \quad 0 = 12,67 - 2,94 * t \quad ; \quad t = \dfrac {\ce{12,67}}{\ce{2,94} = 4,31 \ s}  } $$
+$$ \ce{\textrm{v} = v_0 + a * t \quad ; \quad 0 = 12,67 - 2,94 * t \quad ; \quad t = \dfrac {\ce{12,67}}{\ce{2,94}} = 4,31 \ s}   $$
 
 $$\ce{x = x_0 + v_0 * t + \dfrac {1}{2} * a * t^2 \quad ; \quad  x = 0 + 12,67 * 4,31 - \dfrac {1}{2} * 2,94 * 4,31^2 = 27,30 \ m }$$
  
