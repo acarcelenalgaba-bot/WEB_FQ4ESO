@@ -2,7 +2,7 @@
 
 ## **1. Introducción**
 
-En esta unidad vamos a introducirnos en el mundo de la **física**, concretamente estudiaremos el movimiento y sus causas. Veremos qué implica el movimiento y las magnitudes que lo describen (**cinemática**) para, posteriormente, establecer las magnitudes que originan ese movimiento (**dinámica**).
+En esta unidad vamos a introducirnos en el mundo de la **física**, concretamente empezaremos estudiando el movimiento y sus causas. Veremos qué implica el movimiento y las magnitudes que lo describen (**cinemática**) para, posteriormente, establecer las magnitudes que originan ese movimiento (**dinámica**).
 
 ## **2. Las magnitudes vectoriales**
 
